@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Executive Briefing — Mike Leonard's Plumbing & Drain Cleaning | GetNewCustomers.com</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111315'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23F9F8F4' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23C36A3E'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F9F8F4;
+      --surface: #FFFFFF;
+      --surface-alt: #F1EFE8;
+      --ink: #111315;
+      --ink-mid: #43474D;
+      --ink-soft: #6C7178;
+      --accent: #C36A3E;
+      --accent-dark: #9B4F2A;
+      --accent-tint: #FBF3EE;
+      --rule: rgba(17, 19, 21, 0.14);
+      --rule-strong: rgba(17, 19, 21, 0.28);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    body { background: var(--bg); color: var(--ink); line-height: 1.6; overflow-x: hidden; }
+    h1, h2, h3 { font-family: 'Bricolage Grotesque', sans-serif; letter-spacing: -0.03em; line-height: 1.08; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .mono { font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.07em; }
+
+    /* Top Presentation Deck Bar */
+    .deck-bar {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(249, 248, 244, 0.96);
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .deck-bar-inner {
+      max-width: 1200px; margin: 0 auto; padding: 0.7rem clamp(1rem, 3vw, 2.25rem);
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+    }
+    .deck-id { display: flex; align-items: center; gap: 0.65rem; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; }
+    .deck-dot { width: 10px; height: 10px; background: var(--accent); flex-shrink: 0; }
+    .slide-nav { display: flex; gap: 0.25rem; overflow-x: auto; scrollbar-width: none; }
+    .slide-nav::-webkit-scrollbar { display: none; }
+    .slide-nav a {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 600; text-transform: uppercase;
+      padding: 0.42rem 0.68rem; border: 1px solid transparent; color: var(--ink-mid); white-space: nowrap;
+    }
+    .slide-nav a:hover { border-color: var(--rule-strong); color: var(--ink); background: var(--surface); }
+    .pdf-btn {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase;
+      padding: 0.48rem 0.85rem; background: var(--ink); color: var(--bg); white-space: nowrap;
+    }
+    .pdf-btn:hover { background: var(--accent); }
+
+    /* Slides */
+    .slide {
+      border-bottom: 1.5px solid var(--rule-strong);
+      padding: clamp(3rem, 6vw, 5.25rem) 0;
+      scroll-margin-top: 66px;
+    }
+    .slide-alt { background: var(--surface-alt); }
+    .slide-dark { background: var(--ink); color: var(--bg); }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 clamp(1.1rem, 3.5vw, 2.5rem); }
+
+    .slide-kicker {
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+      padding-bottom: 1rem; margin-bottom: 2rem; border-bottom: 1px solid var(--rule-strong);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; color: var(--accent-dark);
+    }
+    .slide-dark .slide-kicker { border-color: rgba(249,248,244,0.2); color: var(--accent); }
+
+    /* Slide 1: Cover */
+    .cover-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: clamp(2rem, 5vw, 4rem); align-items: end; }
+    .cover-h1 { font-size: clamp(2.4rem, 5.2vw, 4.35rem); font-weight: 800; margin-bottom: 1.35rem; max-width: 15ch; }
+    .cover-lede { font-size: 1.08rem; color: var(--ink-mid); max-width: 56ch; margin-bottom: 2rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn-primary, .btn-secondary {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      padding: 0.9rem 1.35rem; display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+    .btn-primary { background: var(--accent); color: #FFFFFF; border: 1.5px solid var(--ink); }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary { background: var(--surface); color: var(--ink); border: 1.5px solid var(--ink); }
+    .btn-secondary:hover { background: var(--surface-alt); }
+    .slide-dark .btn-secondary { background: transparent; color: var(--bg); border-color: rgba(249,248,244,0.45); }
+
+    .dossier-card {
+      background: var(--surface); border: 1.5px solid var(--ink); padding: 1.5rem;
+      display: grid; gap: 0.95rem;
+    }
+    .d-row { display: flex; justify-content: space-between; gap: 1rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--rule); font-size: 0.88rem; }
+    .d-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .d-row span:first-child { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--ink-soft); text-transform: uppercase; }
+    .d-row strong { text-align: right; color: var(--ink); }
+
+    .exec-summary-box {
+      margin-top: 2.25rem; background: var(--accent-tint); border: 1.5px solid var(--ink); border-left: 5px solid var(--accent);
+      padding: 1.25rem 1.45rem; font-size: 0.98rem;
+    }
+    .exec-summary-box strong { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; text-transform: uppercase; color: var(--accent-dark); display: block; margin-bottom: 0.35rem; }
+
+    /* Slide 2: Gaps & Peer Matrix */
+    .slide-h2 { font-size: clamp(1.9rem, 3.6vw, 2.9rem); font-weight: 800; margin-bottom: 1.75rem; max-width: 22ch; }
+    .gaps-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-bottom: 2.25rem; }
+    .gap-card { background: var(--surface); border: 1.5px solid var(--ink); padding: 1.4rem; display: flex; flex-direction: column; gap: 0.7rem; }
+    .gap-num { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 700; color: var(--accent-dark); }
+    .gap-card h3 { font-size: 1.2rem; }
+    .gap-saw { font-size: 0.9rem; color: var(--ink-mid); }
+    .gap-fix { margin-top: auto; padding-top: 0.75rem; border-top: 1px dashed var(--rule-strong); font-size: 0.88rem; color: var(--ink); }
+    .gap-fix b { color: var(--accent-dark); font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; display: block; margin-bottom: 0.2rem; }
+
+    .table-wrap { overflow-x: auto; border: 1.5px solid var(--ink); background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 0.88rem; }
+    th { background: var(--ink); color: var(--bg); text-align: left; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; padding: 0.85rem 1rem; }
+    td { padding: 0.85rem 1rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    tr:first-child td { background: var(--accent-tint); font-weight: 600; }
+    tr:last-child td { border-bottom: 0; }
+
+    /* Slide 3: Embedded Live Demo */
+    .demo-controls { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.1rem; }
+    .vp-group { display: inline-flex; border: 1.5px solid var(--ink); background: var(--surface); }
+    .vp-btn {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+      padding: 0.55rem 0.9rem; border-right: 1px solid var(--ink);
+    }
+    .vp-btn:last-child { border-right: 0; }
+    .vp-btn.active { background: var(--ink); color: var(--bg); }
+
+    .stage-box {
+      background: var(--surface-alt); border: 1.5px solid var(--ink); padding: 1.1rem;
+      display: flex; justify-content: center; overflow-x: auto; margin-bottom: 1.5rem;
+    }
+    .frame-wrap { width: 100%; border: 2px solid var(--ink); background: #FFFFFF; transition: width 180ms ease; }
+    .frame-wrap.is-mobile { width: 390px; }
+    .frame-bar {
+      background: var(--ink); color: var(--bg); padding: 0.45rem 0.8rem;
+      display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; text-transform: uppercase;
+    }
+    .demo-frame { width: 100%; height: 540px; border: 0; display: block; }
+
+    .bullets-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .bullet-pill { background: var(--surface); border: 1px solid var(--rule-strong); padding: 1rem 1.1rem; font-size: 0.88rem; color: var(--ink-mid); }
+    .bullet-pill strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--accent-dark); margin-bottom: 0.3rem; }
+
+    /* Slide 4 & 5: Follow-up + Next Step */
+    .split-2 { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+    .followup-card { background: var(--surface); border: 1.5px solid var(--ink); padding: 1.65rem; }
+    .followup-card h3 { font-size: 1.45rem; margin-bottom: 0.7rem; }
+    .followup-card p { color: var(--ink-mid); margin-bottom: 1.25rem; }
+    .unknowns-note { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px dashed var(--rule-strong); font-size: 0.82rem; color: var(--ink-soft); }
+
+    .promise-list { list-style: none; display: grid; gap: 0.85rem; margin: 1.5rem 0 2rem; }
+    .promise-list li { padding-left: 1.4rem; position: relative; color: rgba(249,248,244,0.88); font-size: 1rem; }
+    .promise-list li::before { content: "■"; position: absolute; left: 0; color: var(--accent); font-size: 0.75rem; top: 0.25rem; }
+    .contact-panel { background: rgba(255,255,255,0.06); border: 1px solid rgba(249,248,244,0.22); padding: 1.75rem; }
+    .contact-panel h3 { font-size: 1.35rem; color: #FFFFFF; margin-bottom: 0.75rem; }
+    .contact-panel p { color: rgba(249,248,244,0.8); font-size: 0.94rem; margin-bottom: 0.65rem; }
+
+    @media (max-width: 900px) {
+      .cover-grid, .gaps-grid, .bullets-row, .split-2 { grid-template-columns: 1fr; }
+      .demo-frame { height: 440px; }
+    }
+    @media print {
+      .deck-bar, .demo-controls, .stage-box { display: none !important; }
+      .slide { page-break-after: always; padding: 1.5rem 0; border-bottom: none; }
+      .slide-dark { background: #FFFFFF !important; color: #111315 !important; }
+      .slide-dark * { color: #111315 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="deck-bar">
+    <div class="deck-bar-inner">
+      <div class="deck-id">
+        <span class="deck-dot" aria-hidden="true"></span>
+        <span>EXECUTIVE BRIEFING // Mike Leonard's Plumbing & Drain Cleaning</span>
+      </div>
+      <nav class="slide-nav" aria-label="Presentation sections">
+        <a href="#s1">01 Brief</a>
+        <a href="#s2">02 Mobile Gaps</a>
+        <a href="#s3">03 Live Demo</a>
+        <a href="#s4">04 Follow-Up</a>
+        <a href="#s5">05 Next Step</a>
+      </nav>
+      <button type="button" class="pdf-btn" onclick="window.print()">Save / Print PDF</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- SLIDE 1: EXECUTIVE COVER -->
+    <section id="s1" class="slide">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>01 / EXECUTIVE OPPORTUNITY BRIEF</span>
+          <span>Plumbing & Drain · Hershey, PA · PREPARED NOV 27, 2026</span>
+        </div>
+        <div class="cover-grid">
+          <div>
+            <h1 class="cover-h1">Great local reputation. A mobile hero clipped in half on phones.</h1>
+            <p class="cover-lede">Prepared privately for Mike Leonard's Plumbing & Drain Cleaning by Jason Tierney (GetNewCustomers.com, right next door in Hummelstown). Zero invented stats — only directly observed mobile facts.</p>
+            <div class="cta-row">
+              <a class="btn-primary" href="#s3">Inspect Your Live Demo &darr;</a>
+              <a class="btn-secondary" href="#s2">See The 3 Measured Gaps</a>
+            </div>
+          </div>
+          <aside class="dossier-card">
+            <div class="d-row"><span>Prepared For</span><strong>Mike Leonard's Plumbing & Drain Cleaning</strong></div>
+            <div class="d-row"><span>Market</span><strong>Hershey, Hummelstown, Palmyra & Greater Harrisburg</strong></div>
+            <div class="d-row"><span>Published Phone</span><strong>(717) 533-4499</strong></div>
+            <div class="d-row"><span>Prepared By</span><strong>Jason Tierney · GetNewCustomers.com</strong></div>
+            <div class="d-row"><span>Status</span><strong>Private Concept Preview · Zero Obligation</strong></div>
+          </aside>
+        </div>
+        <div class="exec-summary-box">
+          <strong>Bottom Line (Measured Nov 27, 2026)</strong>
+          On a 390px phone viewport, mikeleonardsplumbing.com rendered at 768px wide — visibly clipping the hero text — while a cookie overlay covered the lower first screen and hid any readable phone number or request button.
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: 3 MEASURED GAPS & PEER COMPARISON -->
+    <section id="s2" class="slide slide-alt">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>02 / DIRECTLY OBSERVED MOBILE AUDIT (390PX VIEWPORT)</span>
+          <span>LIVE SITE: https://www.mikeleonardsplumbing.com/</span>
+        </div>
+        <h2 class="slide-h2">Three concrete leaks any homeowner hits on a phone today.</h2>
+        <div class="gaps-grid">
+          <article class="gap-card"><span class="gap-num">GAP 01</span><h3>768px rendered width clips the hero on a 390px phone</h3><p class="gap-saw">In a 390x844 mobile browser check, the page rendered 768px wide (clipping right-edge hero copy), whereas Central Penn and Zimmerman fit cleanly at 390px.</p><div class="gap-fix"><b>FAST FIX</b>True responsive mobile layout with zero horizontal overflow and instant above-the-fold clarity.</div></article>
+<article class="gap-card"><span class="gap-num">GAP 02</span><h3>No readable phone number or CTA on the first mobile screen</h3><p class="gap-saw">A cookie banner covered the bottom of screen 1, leaving no clear tap-to-call button or request CTA visible without scrolling (Zimmerman puts both right at the top).</p><div class="gap-fix"><b>FAST FIX</b>Put (717) 533-4499 and a clear Request button cleanly in the first mobile view.</div></article>
+<article class="gap-card"><span class="gap-num">GAP 03</span><h3>Meta description targets 'Rutherford' + callback-only form label</h3><p class="gap-saw">The homepage meta description asks visitors looking for a 'Rutherford plumber' to call, and the form is labeled 'Request Call Back' rather than an estimate request.</p><div class="gap-fix"><b>FAST FIX</b>Align titles/descriptions with Hershey, Hummelstown & Harrisburg and label the estimate path clearly.</div></article>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Local Shop</th>
+                <th>Key Structural Check</th>
+                <th>First Mobile Screen (390px)</th>
+                <th>Estimate / Technical Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Mike Leonard's (Live)</td><td>768px wide (clipped)</td><td>Hidden behind cookie banner on screen 1</td><td>LocalBusiness JSON-LD present; form labeled Call Back</td></tr>
+<tr><td>Zimmerman Plumbing</td><td>390px clean fit</td><td>(717) 696-1042 + Schedule a Service in screen 1</td><td>Central PA + free estimates in meta</td></tr>
+<tr><td>Central Penn Plumbing</td><td>390px clean fit</td><td>Click-to-call 717-591-1344 near top</td><td>Mechanicsburg plumbing meta; no JSON-LD</td></tr>
+<tr><td>C.F. Acri & Son</td><td>390px clean fit</td><td>Explicit Res/Com estimate links visible</td><td>No meta description or JSON-LD</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: INTERACTIVE LIVE DEMO -->
+    <section id="s3" class="slide">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>03 / CUSTOM CONCEPT REDESIGN (LIVE PREVIEW)</span>
+          <span>UNOFFICIAL PREVIEW · ZERO INVENTED CLAIMS</span>
+        </div>
+        <div class="demo-controls">
+          <h2 class="slide-h2" style="margin-bottom:0;">Your upgraded front door — already built.</h2>
+          <div style="display:flex;gap:0.65rem;flex-wrap:wrap;align-items:center;">
+            <div class="vp-group" role="group" aria-label="Switch preview viewport">
+              <button type="button" class="vp-btn active" data-vp="desktop">Desktop</button>
+              <button type="button" class="vp-btn" data-vp="mobile">Phone 390px</button>
+            </div>
+            <a class="btn-primary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/mike-leonard-plumbing-demo/" target="_blank" rel="noopener noreferrer">Open Fullscreen ↗</a>
+          </div>
+        </div>
+
+        <div class="stage-box">
+          <div class="frame-wrap" id="frameWrap">
+            <div class="frame-bar">
+              <span id="frameMode">PREVIEW // DESKTOP VIEW</span>
+              <span>LIVE ON HOSTINGER</span>
+            </div>
+            <iframe class="demo-frame" src="https://limitless-lime-goshawk-85.hostingersite.com/sites/mike-leonard-plumbing-demo/" title="Live concept redesign for Mike Leonard's Plumbing & Drain Cleaning"></iframe>
+          </div>
+        </div>
+
+        <div class="bullets-row">
+          <div class="bullet-pill"><strong>HIGHLIGHT 01</strong>Machined Service Directory card listing all 6 verified services (Drain Cleaning through Water Treatment)</div>
+<div class="bullet-pill"><strong>HIGHLIGHT 02</strong>Prominent (717) 533-4499 + Mon–Fri 7a–5p + Emergency availability with 0px mobile overflow</div>
+<div class="bullet-pill"><strong>HIGHLIGHT 03</strong>Built strictly from public facts on mikeleonardsplumbing.com — zero invented claims</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: ESTIMATE FOLLOW-UP SYSTEM -->
+    <section id="s4" class="slide slide-alt">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>04 / BEYOND THE WEBSITE — ESTIMATE RECOVERY</span>
+          <span>BUILT FOR THE PERSON ANSWERING THE PHONE</span>
+        </div>
+        <div class="split-2">
+          <div>
+            <h2 class="slide-h2">The website earns the call. Follow-up wins the job.</h2>
+            <p style="font-size:1.05rem;color:var(--ink-mid);max-width:56ch;">A clean mobile front door captures the emergency and replacement calls. Our free 1-page Plumbing Estimate Follow-Up Map keeps every open water heater or sewer estimate assigned to one owner with a clear callback date.</p>
+            <p class="unknowns-note"><strong>What we did not check (honest boundary):</strong> Single-viewport browser check at 390x844 on Nov 27, 2026 (no form submitted). Actual search rankings, traffic, call volume, and real-device Safari behavior remain unverified until checked together.</p>
+          </div>
+          <div class="followup-card">
+            <span class="mono" style="font-size:0.68rem;font-weight:700;color:var(--accent-dark);display:block;margin-bottom:0.4rem;">FREE RESOURCE FOR YOUR OFFICE</span>
+            <h3>Plumbing Estimate Follow-Up Map</h3>
+            <p>One clean page kept by the desk so every open estimate has a named owner, a callback due date, and one clear line on what happened. Free — no spam, no list.</p>
+            <a class="btn-primary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/plumbing-landing/" target="_blank" rel="noopener noreferrer">View / Request The Free Map ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: ZERO-PRESSURE NEXT STEP -->
+    <section id="s5" class="slide slide-dark">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>05 / ZERO-PRESSURE NEXT STEP</span>
+          <span>GETNEWCUSTOMERS.COM · HUMMELSTOWN, PA</span>
+        </div>
+        <div class="split-2">
+          <div>
+            <h2 class="slide-h2" style="color:#FFFFFF;">If you like it, we make it yours. If not, no hard feelings.</h2>
+            <ul class="promise-list">
+              <li><strong>100% Domain &amp; Site Ownership:</strong> We never hold a contractor's domain or website hostage.</li>
+              <li><strong>Zero 12-Month Lock-Ins:</strong> Straight fixed project builds and month-to-month growth support.</li>
+              <li><strong>Contractor-Run Locally:</strong> Built by Jason Tierney in Hummelstown (27 years in the trades — landscaping, painting, and property maintenance).</li>
+            </ul>
+            <div class="cta-row">
+              <a class="btn-primary" href="mailto:jason@ugcjay.com?subject=Mike%20Leonard's%20Plumbing%20&%20Drain%20Cleaning%20—%2010-Minute%20Walkthrough">Reply to Jason for a 10-Min Walkthrough</a>
+              <a class="btn-secondary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/mike-leonard-plumbing-demo/" target="_blank" rel="noopener noreferrer">Re-Open Live Demo ↗</a>
+            </div>
+          </div>
+          <div class="contact-panel">
+            <span class="mono" style="font-size:0.68rem;color:var(--accent);display:block;margin-bottom:0.5rem;">DIRECT CONTACT</span>
+            <h3>Jason C. Tierney</h3>
+            <p><strong>GetNewCustomers.com</strong></p>
+            <p>284 Grandview Road, Hummelstown, PA 17036</p>
+            <p>Email: <a href="mailto:jason@ugcjay.com" style="text-decoration:underline;">jason@ugcjay.com</a></p>
+            <p style="margin-top:1rem;font-size:0.82rem;color:rgba(249,248,244,0.6);">Need a copy for a partner? Hit <strong>Save / Print PDF</strong> in the top bar for a clean printable deck.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.querySelectorAll('.vp-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const isMob = btn.dataset.vp === 'mobile';
+        document.querySelectorAll('.vp-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        document.getElementById('frameWrap').classList.toggle('is-mobile', isMob);
+        document.getElementById('frameMode').textContent = isMob ? 'PREVIEW // 390PX PHONE VIEW' : 'PREVIEW // DESKTOP VIEW';
+      });
+    });
+  </script>
+</body>
+</html>
