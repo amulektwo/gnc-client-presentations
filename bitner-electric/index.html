@@ -123,7 +123,8 @@
     tr:last-child td { border-bottom: 0; }
 
     /* Slide 3: Embedded Live Demo */
-    .demo-controls { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.1rem; }
+    .demo-header { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.1rem; }
+    .demo-controls { display: flex; gap: 0.65rem; flex-wrap: wrap; align-items: center; }
     .vp-group { display: inline-flex; border: 1.5px solid var(--ink); background: var(--surface); }
     .vp-btn {
       font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
@@ -136,8 +137,8 @@
       background: var(--surface-alt); border: 1.5px solid var(--ink); padding: 1.1rem;
       display: flex; justify-content: center; overflow-x: auto; margin-bottom: 1.5rem;
     }
-    .frame-wrap { width: 100%; border: 2px solid var(--ink); background: #FFFFFF; transition: width 180ms ease; }
-    .frame-wrap.is-mobile { width: 390px; }
+    .frame-wrap { width: 100%; border: 2px solid var(--ink); background: #FFFFFF; transition: width 180ms ease; flex-shrink: 0; }
+    .frame-wrap.is-mobile { width: 394px; }
     .frame-bar {
       background: var(--ink); color: var(--bg); padding: 0.45rem 0.8rem;
       display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; text-transform: uppercase;
@@ -165,9 +166,10 @@
     @media (max-width: 900px) {
       .cover-grid, .gaps-grid, .bullets-row, .split-2 { grid-template-columns: 1fr; }
       .demo-frame { height: 440px; }
+      .stage-box { justify-content: flex-start; }
     }
     @media print {
-      .deck-bar, .demo-controls, .stage-box { display: none !important; }
+      .deck-bar, .demo-controls, .stage-box, .no-print { display: none !important; }
       .slide { page-break-after: always; padding: 1.5rem 0; border-bottom: none; }
       .slide-dark { background: #FFFFFF !important; color: #111315 !important; }
       .slide-dark * { color: #111315 !important; }
@@ -202,8 +204,8 @@
         </div>
         <div class="cover-grid">
           <div>
-            <h1 class="cover-h1">51 years of trust. One mobile gap costing you panel calls.</h1>
-            <p class="cover-lede">Prepared privately for Bitner Electric by Jason Tierney (GetNewCustomers.com, Hummelstown, PA). Zero invented traffic claims — only what a Harrisburg homeowner directly sees on a 390px phone today.</p>
+            <h1 class="cover-h1">51 years of trust. One mobile gap between search and the phone.</h1>
+            <p class="cover-lede">Prepared privately for Bitner Electric by Jason Tierney (GetNewCustomers.com, Hummelstown, PA). Zero invented traffic or call claims — only what a Harrisburg homeowner directly sees on a 390px phone today.</p>
             <div class="cta-row">
               <a class="btn-primary" href="#s3">Inspect Your Live Demo &darr;</a>
               <a class="btn-secondary" href="#s2">See The 3 Measured Gaps</a>
@@ -212,14 +214,14 @@
           <aside class="dossier-card">
             <div class="d-row"><span>Prepared For</span><strong>Bitner Electric</strong></div>
             <div class="d-row"><span>Market</span><strong>51 Years Serving Central PA (Est. 1975)</strong></div>
-            <div class="d-row"><span>Published Phone</span><strong>(717) 564-5070</strong></div>
+            <div class="d-row"><span>Mobile Phone Check</span><strong>Plain text on live site (not tap-to-call)</strong></div>
             <div class="d-row"><span>Prepared By</span><strong>Jason Tierney · GetNewCustomers.com</strong></div>
             <div class="d-row"><span>Status</span><strong>Private Concept Preview · Zero Obligation</strong></div>
           </aside>
         </div>
         <div class="exec-summary-box">
           <strong>Bottom Line (Measured Nov 27, 2026)</strong>
-          Bitner's live site is secure and fits a phone, but it is quiet when a homeowner is ready to act: the phone number is plain text (not a call button), panel upgrades are buried as one bullet, and the homepage still reads 'over 40 years' instead of 51.
+          Bitner's live site is secure and fits a phone without horizontal overflow, but it is quiet when a homeowner is ready to act: the phone number is plain text (not a tap-to-call button), panel upgrades are buried as one bullet, and the homepage still reads 'over 40 years' instead of 51.
         </div>
       </div>
     </section>
@@ -231,10 +233,10 @@
           <span>02 / DIRECTLY OBSERVED MOBILE AUDIT (390PX VIEWPORT)</span>
           <span>LIVE SITE: https://www.bitnerelectric.com/</span>
         </div>
-        <h2 class="slide-h2">Three concrete leaks any homeowner hits on a phone today.</h2>
+        <h2 class="slide-h2">Three concrete obstacles observed on a phone screen today.</h2>
         <div class="gaps-grid">
           <article class="gap-card"><span class="gap-num">GAP 01</span><h3>Phone number is plain text — not a tap-to-call button</h3><p class="gap-saw">No clickable tel: link on the homepage, residential page, or contact page. The estimate form sits 1.7 phone screens down on a separate Contact Us page.</p><div class="gap-fix"><b>FAST FIX</b>One-tap Call 24/7 header button + short above-the-fold estimate form on residential and panel pages.</div></article>
-<article class="gap-card"><span class="gap-num">GAP 02</span><h3>No dedicated Panel & Service Upgrades page</h3><p class="gap-saw">Panel upgrades are one bullet on a long residential page. Meanwhile, local peer Hurley Electric runs a dedicated /panel-upgrade/ page with a form in the first screen.</p><div class="gap-fix"><b>FAST FIX</b>Give Panel & Service Upgrades its own clear page answering homeowner questions with a direct estimate path.</div></article>
+<article class="gap-card"><span class="gap-num">GAP 02</span><h3>No dedicated Panel & Service Upgrades page</h3><p class="gap-saw">Panel upgrades appear as one bullet on a long residential page. Meanwhile, local peer Hurley Electric runs a dedicated /electrical-services/panel-upgrade/ page with call links (and a first-screen form on its homepage).</p><div class="gap-fix"><b>FAST FIX</b>Give Panel & Service Upgrades its own clear page answering homeowner questions with a direct estimate path.</div></article>
 <article class="gap-card"><span class="gap-num">GAP 03</span><h3>Homepage still says 'over 40 years' + dead Google+ link</h3><p class="gap-saw">Bitner has been serving Central PA since 1975 (51 years in 2026), yet two homepage lines still say 'over 40 years' and the footer links to defunct Google+.</p><div class="gap-fix"><b>FAST FIX</b>Update trust copy to 51 years, remove dead links, and pair the modernized front door with a 1-page estimate follow-up sheet.</div></article>
         </div>
         <div class="table-wrap">
@@ -248,10 +250,10 @@
               </tr>
             </thead>
             <tbody>
-              <tr><td>Bitner Electric (Live)</td><td>No (1 bullet)</td><td>Plain text (no tap-to-call)</td><td>Hard — separate page, 1.7 screens down</td></tr>
-<tr><td>Hurley Electric</td><td>Yes (/panel-upgrade/)</td><td>Top call bar + form in screen 1</td><td>Easy — form above the fold</td></tr>
-<tr><td>J.S. Mixon</td><td>On homepage</td><td>Big Call Now + Email buttons</td><td>OK — 1 tap to call; form at bottom</td></tr>
-<tr><td>Kevin's Electrical</td><td>Harrisburg page leads w/ panels</td><td>Top call bar + Estimate button</td><td>Easy — 1 tap to estimate form</td></tr>
+              <tr><td>Bitner Electric (Live)</td><td>No (1 bullet)</td><td>Plain text (no tap-to-call)</td><td>Separate Contact page; form 1.7 screens down</td></tr>
+<tr><td>Hurley Electric</td><td>Yes (/electrical-services/panel-upgrade/)</td><td>Top call bar; homepage has form in screen 1</td><td>Dedicated panel page with direct call links</td></tr>
+<tr><td>J.S. Mixon</td><td>On homepage</td><td>Big Call Now + Email buttons</td><td>1 tap to call; form at bottom</td></tr>
+<tr><td>Kevin's Electrical</td><td>Harrisburg page leads w/ panels</td><td>Top call bar + Estimate button</td><td>1 tap to estimate form</td></tr>
             </tbody>
           </table>
         </div>
@@ -265,9 +267,9 @@
           <span>03 / CUSTOM CONCEPT REDESIGN (LIVE PREVIEW)</span>
           <span>UNOFFICIAL PREVIEW · ZERO INVENTED CLAIMS</span>
         </div>
-        <div class="demo-controls">
+        <div class="demo-header">
           <h2 class="slide-h2" style="margin-bottom:0;">Your upgraded front door — already built.</h2>
-          <div style="display:flex;gap:0.65rem;flex-wrap:wrap;align-items:center;">
+          <div class="demo-controls">
             <div class="vp-group" role="group" aria-label="Switch preview viewport">
               <button type="button" class="vp-btn active" data-vp="desktop">Desktop</button>
               <button type="button" class="vp-btn" data-vp="mobile">Phone 390px</button>
@@ -287,9 +289,9 @@
         </div>
 
         <div class="bullets-row">
-          <div class="bullet-pill"><strong>HIGHLIGHT 01</strong>Tactile circuit-breaker Service Directory listing all 8 verified Bitner services + license PA180565</div>
-<div class="bullet-pill"><strong>HIGHLIGHT 02</strong>One-tap 24/7 Call button + above-the-fold Request an Estimate button (0 overflow at 390px)</div>
-<div class="bullet-pill"><strong>HIGHLIGHT 03</strong>Built strictly from public facts on bitnerelectric.com — zero invented reviews or claims</div>
+          <div class="bullet-pill"><strong>HIGHLIGHT 01</strong>Tactile circuit-breaker Service Directory organized from Bitner's public service pages (panel upgrades, residential, commercial, industrial)</div>
+<div class="bullet-pill"><strong>HIGHLIGHT 02</strong>One-tap 24/7 Call button + above-the-fold Request an Estimate button built for a 390px phone screen</div>
+<div class="bullet-pill"><strong>HIGHLIGHT 03</strong>Unofficial concept preview built strictly from public facts on bitnerelectric.com — zero invented reviews or guarantees</div>
         </div>
       </div>
     </section>
@@ -298,20 +300,20 @@
     <section id="s4" class="slide slide-alt">
       <div class="wrap">
         <div class="slide-kicker">
-          <span>04 / BEYOND THE WEBSITE — ESTIMATE RECOVERY</span>
+          <span>04 / BEYOND THE WEBSITE — ESTIMATE FOLLOW-UP</span>
           <span>BUILT FOR THE PERSON ANSWERING THE PHONE</span>
         </div>
         <div class="split-2">
           <div>
-            <h2 class="slide-h2">The website earns the call. Follow-up wins the job.</h2>
-            <p style="font-size:1.05rem;color:var(--ink-mid);max-width:56ch;">Fixing the website earns the panel call. The free 1-page Panel Estimate Follow-Up Map makes sure no quoted upgrade goes cold after the homeowner says 'we'll talk it over' — one row per open estimate, one named owner, one callback due date.</p>
+            <h2 class="slide-h2">A clear front door helps the homeowner reach you. A simple sheet keeps estimates organized.</h2>
+            <p style="font-size:1.05rem;color:var(--ink-mid);max-width:56ch;">Once an estimate goes out and the homeowner says 'we'll talk it over,' the 1-page Panel Estimate Follow-Up Map gives your office one row per open quote, one named owner, and one callback due date — no software required.</p>
             <p class="unknowns-note"><strong>What we did not check (honest boundary):</strong> Public browser check at 390x844 on Nov 27, 2026. We did not inspect private call volume, paid ad spend, Google Business Profile backend, or internal CRM follow-up.</p>
           </div>
           <div class="followup-card">
-            <span class="mono" style="font-size:0.68rem;font-weight:700;color:var(--accent-dark);display:block;margin-bottom:0.4rem;">FREE RESOURCE FOR YOUR OFFICE</span>
+            <span class="mono" style="font-size:0.68rem;font-weight:700;color:var(--accent-dark);display:block;margin-bottom:0.4rem;">ONE-PAGE OFFICE RESOURCE</span>
             <h3>Panel Estimate Follow-Up Map</h3>
-            <p>One clean page kept by the desk so every open estimate has a named owner, a callback due date, and one clear line on what happened. Free — no spam, no list.</p>
-            <a class="btn-primary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/electrician-landing/" target="_blank" rel="noopener noreferrer">View / Request The Free Map ↗</a>
+            <p>One clean page kept by the desk so every open estimate has a named owner, a callback due date, and one clear line on what happened.</p>
+            <a class="btn-primary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/electrician-landing/" target="_blank" rel="noopener noreferrer">Preview The 1-Page Map Concept ↗</a>
           </div>
         </div>
       </div>
@@ -333,7 +335,7 @@
               <li><strong>Contractor-Run Locally:</strong> Built by Jason Tierney in Hummelstown (27 years in the trades — landscaping, painting, and property maintenance).</li>
             </ul>
             <div class="cta-row">
-              <a class="btn-primary" href="mailto:jason@ugcjay.com?subject=Bitner%20Electric%20—%2010-Minute%20Walkthrough">Reply to Jason for a 10-Min Walkthrough</a>
+              <a class="btn-primary" href="mailto:jason@ugcjay.com?subject=Bitner%20Electric%20%E2%80%94%2010-Minute%20Walkthrough">Reply to Jason for a 10-Min Walkthrough</a>
               <a class="btn-secondary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/bitner-electric-demo/" target="_blank" rel="noopener noreferrer">Re-Open Live Demo ↗</a>
             </div>
           </div>
@@ -343,7 +345,7 @@
             <p><strong>GetNewCustomers.com</strong></p>
             <p>284 Grandview Road, Hummelstown, PA 17036</p>
             <p>Email: <a href="mailto:jason@ugcjay.com" style="text-decoration:underline;">jason@ugcjay.com</a></p>
-            <p style="margin-top:1rem;font-size:0.82rem;color:rgba(249,248,244,0.6);">Need a copy for a partner? Hit <strong>Save / Print PDF</strong> in the top bar for a clean printable deck.</p>
+            <p class="no-print" style="margin-top:1rem;font-size:0.82rem;color:rgba(249,248,244,0.6);">Need a copy for a partner? Hit <strong>Save / Print PDF</strong> in the top bar for a clean printable deck.</p>
           </div>
         </div>
       </div>

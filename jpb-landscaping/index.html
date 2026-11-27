@@ -123,7 +123,8 @@
     tr:last-child td { border-bottom: 0; }
 
     /* Slide 3: Embedded Live Demo */
-    .demo-controls { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.1rem; }
+    .demo-header { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.1rem; }
+    .demo-controls { display: flex; gap: 0.65rem; flex-wrap: wrap; align-items: center; }
     .vp-group { display: inline-flex; border: 1.5px solid var(--ink); background: var(--surface); }
     .vp-btn {
       font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
@@ -136,8 +137,8 @@
       background: var(--surface-alt); border: 1.5px solid var(--ink); padding: 1.1rem;
       display: flex; justify-content: center; overflow-x: auto; margin-bottom: 1.5rem;
     }
-    .frame-wrap { width: 100%; border: 2px solid var(--ink); background: #FFFFFF; transition: width 180ms ease; }
-    .frame-wrap.is-mobile { width: 390px; }
+    .frame-wrap { width: 100%; border: 2px solid var(--ink); background: #FFFFFF; transition: width 180ms ease; flex-shrink: 0; }
+    .frame-wrap.is-mobile { width: 394px; }
     .frame-bar {
       background: var(--ink); color: var(--bg); padding: 0.45rem 0.8rem;
       display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; text-transform: uppercase;
@@ -165,9 +166,10 @@
     @media (max-width: 900px) {
       .cover-grid, .gaps-grid, .bullets-row, .split-2 { grid-template-columns: 1fr; }
       .demo-frame { height: 440px; }
+      .stage-box { justify-content: flex-start; }
     }
     @media print {
-      .deck-bar, .demo-controls, .stage-box { display: none !important; }
+      .deck-bar, .demo-controls, .stage-box, .no-print { display: none !important; }
       .slide { page-break-after: always; padding: 1.5rem 0; border-bottom: none; }
       .slide-dark { background: #FFFFFF !important; color: #111315 !important; }
       .slide-dark * { color: #111315 !important; }
@@ -202,7 +204,7 @@
         </div>
         <div class="cover-grid">
           <div>
-            <h1 class="cover-h1">Strong technical foundation. Phone buried 14,430 pixels down on mobile.</h1>
+            <h1 class="cover-h1">Strong schema foundation. First in-page phone link sits 14,430px down.</h1>
             <p class="cover-lede">Prepared privately for JPB Landscaping by Jason Tierney (GetNewCustomers.com, Hummelstown, PA — 27 years in landscaping & trades). Directly measured pixel receipts, zero fluff.</p>
             <div class="cta-row">
               <a class="btn-primary" href="#s3">Inspect Your Live Demo &darr;</a>
@@ -211,15 +213,15 @@
           </div>
           <aside class="dossier-card">
             <div class="d-row"><span>Prepared For</span><strong>JPB Landscaping</strong></div>
-            <div class="d-row"><span>Market</span><strong>Residential, Commercial & Government · Arcona Road</strong></div>
-            <div class="d-row"><span>Published Phone</span><strong>(717) 660-8262</strong></div>
+            <div class="d-row"><span>Market</span><strong>Mechanicsburg, PA · Landscaping & Hardscaping</strong></div>
+            <div class="d-row"><span>Mobile Phone Check</span><strong>Menu (523px) / Footer (14,430px)</strong></div>
             <div class="d-row"><span>Prepared By</span><strong>Jason Tierney · GetNewCustomers.com</strong></div>
             <div class="d-row"><span>Status</span><strong>Private Concept Preview · Zero Obligation</strong></div>
           </aside>
         </div>
         <div class="exec-summary-box">
           <strong>Bottom Line (Measured Nov 27, 2026)</strong>
-          JPB beats local peers on HTTPS, clean copy, and full LandscapingBusiness schema — but on a 390px phone, the header phone is hidden, the first usable tel: link is 14,430px down, and the Jobber quote form sits 2,713px into /contact.
+          JPB has HTTPS and strong LandscapingBusiness schema, but on a 390px phone with the menu closed, the first in-page tel: link sits in the footer at 14,430px (about 17.1 phone screens down; opening the menu exposes it at 523px) and the Jobber quote form sits 2,713px into /contact.
         </div>
       </div>
     </section>
@@ -231,9 +233,9 @@
           <span>02 / DIRECTLY OBSERVED MOBILE AUDIT (390PX VIEWPORT)</span>
           <span>LIVE SITE: https://jpblandscaping.com/</span>
         </div>
-        <h2 class="slide-h2">Three concrete leaks any homeowner hits on a phone today.</h2>
+        <h2 class="slide-h2">Three concrete obstacles observed on a phone screen today.</h2>
         <div class="gaps-grid">
-          <article class="gap-card"><span class="gap-num">GAP 01</span><h3>First usable phone link is 14,430px down on mobile</h3><p class="gap-saw">The mobile header hides the phone number inside the hamburger menu; the first clickable tel: link is in the footer at 14,430px and the first quote button is at 14,370px.</p><div class="gap-fix"><b>FAST FIX</b>Put (717) 660-8262 at 98px and 'Request a site visit' at 475px — before any scrolling.</div></article>
+          <article class="gap-card"><span class="gap-num">GAP 01</span><h3>Phone hidden inside menu (523px) or footer (14,430px closed)</h3><p class="gap-saw">With the mobile menu closed, the first in-page tel: link is in the footer at 14,430px (~17.1 phone screens down on a 19.5-screen page) and the first quote button is at 14,370px. Opening the menu reveals the phone at 523px.</p><div class="gap-fix"><b>FAST FIX</b>Put a visible tap-to-call button at 98px and 'Request a site visit' at 475px — before any scrolling or menu taps.</div></article>
 <article class="gap-card"><span class="gap-num">GAP 02</span><h3>Mobile hero pushes the first action below the fold</h3><p class="gap-saw">A stacked credential strip and oversized logo lockup make the mobile hero 953px tall, pushing the first service button to 917px (below an 844px phone screen).</p><div class="gap-fix"><b>FAST FIX</b>Tighten the mobile hero to one crisp screen so headline, scope, and site-visit CTA clear the fold immediately.</div></article>
 <article class="gap-card"><span class="gap-num">GAP 03</span><h3>Jobber form sits 2,713px down behind a 3-way chooser</h3><p class="gap-saw">On /contact, homeowners scroll 2,713px to reach the Jobber form (peer Mitchell's uses Jobber too, but reaches it at 613px). Marketing-email opt-in is also pre-ticked.</p><div class="gap-fix"><b>FAST FIX</b>Move the quote form to the top of the flow, untick marketing opt-in by default, and add Mechanicsburg to the page title.</div></article>
         </div>
@@ -248,7 +250,7 @@
               </tr>
             </thead>
             <tbody>
-              <tr><td>JPB Landscaping (Live)</td><td>No (14,430px down)</td><td>No (14,370px down)</td><td>16,466px mobile height; strong schema</td></tr>
+              <tr><td>JPB Landscaping (Live)</td><td>Menu (523px) / Footer (14,430px)</td><td>Closed-menu quote at 14,370px</td><td>16,466px mobile height (19.5 screens); strong schema</td></tr>
 <tr><td>New Outlook (Harrisburg)</td><td>Yes (top bar)</td><td>Yes — Get a Quote at 535px</td><td>8,042px height; no LocalBusiness schema</td></tr>
 <tr><td>J & T (Mechanicsburg)</td><td>Yes (icon in screen 1)</td><td>Yes — Free Estimate at 598px</td><td>8,333px height; no LocalBusiness schema</td></tr>
 <tr><td>Mitchell's (Mechanicsburg)</td><td>No (homepage)</td><td>Category buttons at 507px</td><td>5,372px height; Jobber form at 613px</td></tr>
@@ -265,9 +267,9 @@
           <span>03 / CUSTOM CONCEPT REDESIGN (LIVE PREVIEW)</span>
           <span>UNOFFICIAL PREVIEW · ZERO INVENTED CLAIMS</span>
         </div>
-        <div class="demo-controls">
+        <div class="demo-header">
           <h2 class="slide-h2" style="margin-bottom:0;">Your upgraded front door — already built.</h2>
-          <div style="display:flex;gap:0.65rem;flex-wrap:wrap;align-items:center;">
+          <div class="demo-controls">
             <div class="vp-group" role="group" aria-label="Switch preview viewport">
               <button type="button" class="vp-btn active" data-vp="desktop">Desktop</button>
               <button type="button" class="vp-btn" data-vp="mobile">Phone 390px</button>
@@ -287,9 +289,9 @@
         </div>
 
         <div class="bullets-row">
-          <div class="bullet-pill"><strong>HIGHLIGHT 01</strong>Architectural Project Scope Directory listing all 6 verified services (Patios, Retaining Walls, Grounds, Drainage, Snow)</div>
-<div class="bullet-pill"><strong>HIGHLIGHT 02</strong>Phone at 98px and 'Request a site visit' CTA at 475px on a 390px phone — 0px overflow</div>
-<div class="bullet-pill"><strong>HIGHLIGHT 03</strong>Unofficial concept preview built strictly from public facts on jpblandscaping.com</div>
+          <div class="bullet-pill"><strong>HIGHLIGHT 01</strong>Architectural Project Scope Directory organized around JPB's public residential and commercial landscaping services</div>
+<div class="bullet-pill"><strong>HIGHLIGHT 02</strong>Concept layout places tap-to-call at 98px and 'Request a site visit' CTA at 475px on a 390px phone</div>
+<div class="bullet-pill"><strong>HIGHLIGHT 03</strong>Unofficial concept preview built strictly from public facts on jpblandscaping.com — zero unverified licenses or ratings</div>
         </div>
       </div>
     </section>
@@ -298,20 +300,20 @@
     <section id="s4" class="slide slide-alt">
       <div class="wrap">
         <div class="slide-kicker">
-          <span>04 / BEYOND THE WEBSITE — ESTIMATE RECOVERY</span>
+          <span>04 / BEYOND THE WEBSITE — ESTIMATE FOLLOW-UP</span>
           <span>BUILT FOR THE PERSON ANSWERING THE PHONE</span>
         </div>
         <div class="split-2">
           <div>
-            <h2 class="slide-h2">The website earns the call. Follow-up wins the job.</h2>
-            <p style="font-size:1.05rem;color:var(--ink-mid);max-width:56ch;">JPB already has the operational credibility — you just shouldn't make a homeowner scroll 19 phone screens to call you. Pair the tightened front door with our clean estimate follow-up workflow so commercial and hardscape bids never slip.</p>
+            <h2 class="slide-h2">Put the phone number in the first screen. Keep every open quote assigned to one owner.</h2>
+            <p style="font-size:1.05rem;color:var(--ink-mid);max-width:56ch;">When a homeowner doesn't have to hunt through a menu or scroll to the footer to reach you, the first step is easier. Pair that front door with a simple 1-page Landscape Quote Follow-Up Sheet so every open estimate has a named owner and callback due date.</p>
             <p class="unknowns-note"><strong>What we did not check (honest boundary):</strong> Read-only public inspection on Nov 27, 2026 (no form submitted). Ad spend, Google Business Profile backend, actual call volume, and close rates were not checked.</p>
           </div>
           <div class="followup-card">
-            <span class="mono" style="font-size:0.68rem;font-weight:700;color:var(--accent-dark);display:block;margin-bottom:0.4rem;">FREE RESOURCE FOR YOUR OFFICE</span>
-            <h3>Landscaping Estimate Follow-Up System</h3>
-            <p>One clean page kept by the desk so every open estimate has a named owner, a callback due date, and one clear line on what happened. Free — no spam, no list.</p>
-            <a class="btn-primary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/landscaping/" target="_blank" rel="noopener noreferrer">View / Request The Free Map ↗</a>
+            <span class="mono" style="font-size:0.68rem;font-weight:700;color:var(--accent-dark);display:block;margin-bottom:0.4rem;">ONE-PAGE OFFICE RESOURCE</span>
+            <h3>Landscape Quote Follow-Up Sheet</h3>
+            <p>One clean page kept by the desk so every open estimate has a named owner, a callback due date, and one clear line on what happened.</p>
+            <a class="btn-primary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/landscaping/" target="_blank" rel="noopener noreferrer">Preview The Quote Follow-Up Sheet ↗</a>
           </div>
         </div>
       </div>
@@ -333,7 +335,7 @@
               <li><strong>Contractor-Run Locally:</strong> Built by Jason Tierney in Hummelstown (27 years in the trades — landscaping, painting, and property maintenance).</li>
             </ul>
             <div class="cta-row">
-              <a class="btn-primary" href="mailto:jason@ugcjay.com?subject=JPB%20Landscaping%20—%2010-Minute%20Walkthrough">Reply to Jason for a 10-Min Walkthrough</a>
+              <a class="btn-primary" href="mailto:jason@ugcjay.com?subject=JPB%20Landscaping%20%E2%80%94%2010-Minute%20Walkthrough">Reply to Jason for a 10-Min Walkthrough</a>
               <a class="btn-secondary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/landscaping-jpb-concept/" target="_blank" rel="noopener noreferrer">Re-Open Live Demo ↗</a>
             </div>
           </div>
@@ -343,7 +345,7 @@
             <p><strong>GetNewCustomers.com</strong></p>
             <p>284 Grandview Road, Hummelstown, PA 17036</p>
             <p>Email: <a href="mailto:jason@ugcjay.com" style="text-decoration:underline;">jason@ugcjay.com</a></p>
-            <p style="margin-top:1rem;font-size:0.82rem;color:rgba(249,248,244,0.6);">Need a copy for a partner? Hit <strong>Save / Print PDF</strong> in the top bar for a clean printable deck.</p>
+            <p class="no-print" style="margin-top:1rem;font-size:0.82rem;color:rgba(249,248,244,0.6);">Need a copy for a partner? Hit <strong>Save / Print PDF</strong> in the top bar for a clean printable deck.</p>
           </div>
         </div>
       </div>

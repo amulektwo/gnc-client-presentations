@@ -123,7 +123,8 @@
     tr:last-child td { border-bottom: 0; }
 
     /* Slide 3: Embedded Live Demo */
-    .demo-controls { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.1rem; }
+    .demo-header { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.1rem; }
+    .demo-controls { display: flex; gap: 0.65rem; flex-wrap: wrap; align-items: center; }
     .vp-group { display: inline-flex; border: 1.5px solid var(--ink); background: var(--surface); }
     .vp-btn {
       font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
@@ -136,8 +137,8 @@
       background: var(--surface-alt); border: 1.5px solid var(--ink); padding: 1.1rem;
       display: flex; justify-content: center; overflow-x: auto; margin-bottom: 1.5rem;
     }
-    .frame-wrap { width: 100%; border: 2px solid var(--ink); background: #FFFFFF; transition: width 180ms ease; }
-    .frame-wrap.is-mobile { width: 390px; }
+    .frame-wrap { width: 100%; border: 2px solid var(--ink); background: #FFFFFF; transition: width 180ms ease; flex-shrink: 0; }
+    .frame-wrap.is-mobile { width: 394px; }
     .frame-bar {
       background: var(--ink); color: var(--bg); padding: 0.45rem 0.8rem;
       display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; text-transform: uppercase;
@@ -165,9 +166,10 @@
     @media (max-width: 900px) {
       .cover-grid, .gaps-grid, .bullets-row, .split-2 { grid-template-columns: 1fr; }
       .demo-frame { height: 440px; }
+      .stage-box { justify-content: flex-start; }
     }
     @media print {
-      .deck-bar, .demo-controls, .stage-box { display: none !important; }
+      .deck-bar, .demo-controls, .stage-box, .no-print { display: none !important; }
       .slide { page-break-after: always; padding: 1.5rem 0; border-bottom: none; }
       .slide-dark { background: #FFFFFF !important; color: #111315 !important; }
       .slide-dark * { color: #111315 !important; }
@@ -202,8 +204,8 @@
         </div>
         <div class="cover-grid">
           <div>
-            <h1 class="cover-h1">Great local reputation. A mobile hero clipped in half on phones.</h1>
-            <p class="cover-lede">Prepared privately for Mike Leonard's Plumbing & Drain Cleaning by Jason Tierney (GetNewCustomers.com, right next door in Hummelstown). Zero invented stats — only directly observed mobile facts.</p>
+            <h1 class="cover-h1">768px desktop width on a 390px phone screen — hero copy clipped.</h1>
+            <p class="cover-lede">Prepared privately for Mike Leonard's Plumbing & Drain Cleaning by Jason Tierney (GetNewCustomers.com, right next door in Hummelstown). Zero invented stats — only directly observed single-viewport browser findings.</p>
             <div class="cta-row">
               <a class="btn-primary" href="#s3">Inspect Your Live Demo &darr;</a>
               <a class="btn-secondary" href="#s2">See The 3 Measured Gaps</a>
@@ -211,15 +213,15 @@
           </div>
           <aside class="dossier-card">
             <div class="d-row"><span>Prepared For</span><strong>Mike Leonard's Plumbing & Drain Cleaning</strong></div>
-            <div class="d-row"><span>Market</span><strong>Hershey, Hummelstown, Palmyra & Greater Harrisburg</strong></div>
-            <div class="d-row"><span>Published Phone</span><strong>(717) 533-4499</strong></div>
+            <div class="d-row"><span>Market</span><strong>Hershey, PA · Residential & Drain Services</strong></div>
+            <div class="d-row"><span>Mobile Phone Check</span><strong>(717) 533-4499</strong></div>
             <div class="d-row"><span>Prepared By</span><strong>Jason Tierney · GetNewCustomers.com</strong></div>
             <div class="d-row"><span>Status</span><strong>Private Concept Preview · Zero Obligation</strong></div>
           </aside>
         </div>
         <div class="exec-summary-box">
           <strong>Bottom Line (Measured Nov 27, 2026)</strong>
-          On a 390px phone viewport, mikeleonardsplumbing.com rendered at 768px wide — visibly clipping the hero text — while a cookie overlay covered the lower first screen and hid any readable phone number or request button.
+          In a 390x844 desktop-identity browser test on Nov 27, 2026, mikeleonardsplumbing.com rendered at 768px wide — visibly clipping right-edge hero text — while a cookie overlay covered the lower first screen and no readable phone number or request button was clearly visible above the fold.
         </div>
       </div>
     </section>
@@ -231,11 +233,11 @@
           <span>02 / DIRECTLY OBSERVED MOBILE AUDIT (390PX VIEWPORT)</span>
           <span>LIVE SITE: https://www.mikeleonardsplumbing.com/</span>
         </div>
-        <h2 class="slide-h2">Three concrete leaks any homeowner hits on a phone today.</h2>
+        <h2 class="slide-h2">Three concrete obstacles observed on a phone screen today.</h2>
         <div class="gaps-grid">
-          <article class="gap-card"><span class="gap-num">GAP 01</span><h3>768px rendered width clips the hero on a 390px phone</h3><p class="gap-saw">In a 390x844 mobile browser check, the page rendered 768px wide (clipping right-edge hero copy), whereas Central Penn and Zimmerman fit cleanly at 390px.</p><div class="gap-fix"><b>FAST FIX</b>True responsive mobile layout with zero horizontal overflow and instant above-the-fold clarity.</div></article>
-<article class="gap-card"><span class="gap-num">GAP 02</span><h3>No readable phone number or CTA on the first mobile screen</h3><p class="gap-saw">A cookie banner covered the bottom of screen 1, leaving no clear tap-to-call button or request CTA visible without scrolling (Zimmerman puts both right at the top).</p><div class="gap-fix"><b>FAST FIX</b>Put (717) 533-4499 and a clear Request button cleanly in the first mobile view.</div></article>
-<article class="gap-card"><span class="gap-num">GAP 03</span><h3>Meta description targets 'Rutherford' + callback-only form label</h3><p class="gap-saw">The homepage meta description asks visitors looking for a 'Rutherford plumber' to call, and the form is labeled 'Request Call Back' rather than an estimate request.</p><div class="gap-fix"><b>FAST FIX</b>Align titles/descriptions with Hershey, Hummelstown & Harrisburg and label the estimate path clearly.</div></article>
+          <article class="gap-card"><span class="gap-num">GAP 01</span><h3>768px rendered width clips right-edge hero copy at 390px</h3><p class="gap-saw">In our 390x844 browser test, the page rendered 768px wide (clipping right-edge hero text), whereas two measured local plumbing peers fit cleanly inside 390px.</p><div class="gap-fix"><b>FAST FIX</b>True responsive mobile layout with zero horizontal overflow and instant above-the-fold clarity.</div></article>
+<article class="gap-card"><span class="gap-num">GAP 02</span><h3>No readable phone number or CTA clearly visible in screen 1</h3><p class="gap-saw">A cookie banner covered the lower portion of the first screen, and neither a clear phone number nor a request button was visible without scrolling (Zimmerman displays both near the top).</p><div class="gap-fix"><b>FAST FIX</b>Place (717) 533-4499 and a clear Request button cleanly in the first mobile view.</div></article>
+<article class="gap-card"><span class="gap-num">GAP 03</span><h3>Meta description targets 'Rutherford' + callback-only form label</h3><p class="gap-saw">The homepage meta description asks visitors looking for a 'Rutherford plumber' to call, and the form is labeled 'Request Call Back' rather than an estimate request.</p><div class="gap-fix"><b>FAST FIX</b>Align titles and descriptions with Hershey and surrounding service areas, and label the estimate path clearly.</div></article>
         </div>
         <div class="table-wrap">
           <table>
@@ -248,10 +250,10 @@
               </tr>
             </thead>
             <tbody>
-              <tr><td>Mike Leonard's (Live)</td><td>768px wide (clipped)</td><td>Hidden behind cookie banner on screen 1</td><td>LocalBusiness JSON-LD present; form labeled Call Back</td></tr>
-<tr><td>Zimmerman Plumbing</td><td>390px clean fit</td><td>(717) 696-1042 + Schedule a Service in screen 1</td><td>Central PA + free estimates in meta</td></tr>
-<tr><td>Central Penn Plumbing</td><td>390px clean fit</td><td>Click-to-call 717-591-1344 near top</td><td>Mechanicsburg plumbing meta; no JSON-LD</td></tr>
-<tr><td>C.F. Acri & Son</td><td>390px clean fit</td><td>Explicit Res/Com estimate links visible</td><td>No meta description or JSON-LD</td></tr>
+              <tr><td>Mike Leonard's (Live)</td><td>768px rendered width (clipped)</td><td>Cookie banner covers lower screen; no clear phone/CTA visible</td><td>LocalBusiness JSON-LD present; form labeled Request Call Back</td></tr>
+<tr><td>Zimmerman Plumbing</td><td>Measured in peer set</td><td>(717) 696-1042 + Schedule a Service visible</td><td>Central PA + free estimates in meta</td></tr>
+<tr><td>Central Penn Plumbing</td><td>Measured in peer set</td><td>Click-to-call 717-591-1344 near top</td><td>Mechanicsburg meta; no LocalBusiness/Plumber JSON-LD on homepage</td></tr>
+<tr><td>C.F. Acri & Son</td><td>Measured in peer set</td><td>Explicit Res/Com estimate links visible</td><td>No meta description; no LocalBusiness/Plumber JSON-LD on homepage</td></tr>
             </tbody>
           </table>
         </div>
@@ -265,9 +267,9 @@
           <span>03 / CUSTOM CONCEPT REDESIGN (LIVE PREVIEW)</span>
           <span>UNOFFICIAL PREVIEW · ZERO INVENTED CLAIMS</span>
         </div>
-        <div class="demo-controls">
+        <div class="demo-header">
           <h2 class="slide-h2" style="margin-bottom:0;">Your upgraded front door — already built.</h2>
-          <div style="display:flex;gap:0.65rem;flex-wrap:wrap;align-items:center;">
+          <div class="demo-controls">
             <div class="vp-group" role="group" aria-label="Switch preview viewport">
               <button type="button" class="vp-btn active" data-vp="desktop">Desktop</button>
               <button type="button" class="vp-btn" data-vp="mobile">Phone 390px</button>
@@ -287,9 +289,9 @@
         </div>
 
         <div class="bullets-row">
-          <div class="bullet-pill"><strong>HIGHLIGHT 01</strong>Machined Service Directory card listing all 6 verified services (Drain Cleaning through Water Treatment)</div>
-<div class="bullet-pill"><strong>HIGHLIGHT 02</strong>Prominent (717) 533-4499 + Mon–Fri 7a–5p + Emergency availability with 0px mobile overflow</div>
-<div class="bullet-pill"><strong>HIGHLIGHT 03</strong>Built strictly from public facts on mikeleonardsplumbing.com — zero invented claims</div>
+          <div class="bullet-pill"><strong>HIGHLIGHT 01</strong>Clean Service Directory card built around Mike Leonard's public Hershey plumbing and drain services</div>
+<div class="bullet-pill"><strong>HIGHLIGHT 02</strong>Prominent (717) 533-4499 tap-to-call header + clear request-form path designed for narrow phone screens</div>
+<div class="bullet-pill"><strong>HIGHLIGHT 03</strong>Unofficial concept preview built strictly from public facts on mikeleonardsplumbing.com — zero invented claims</div>
         </div>
       </div>
     </section>
@@ -298,20 +300,20 @@
     <section id="s4" class="slide slide-alt">
       <div class="wrap">
         <div class="slide-kicker">
-          <span>04 / BEYOND THE WEBSITE — ESTIMATE RECOVERY</span>
+          <span>04 / BEYOND THE WEBSITE — ESTIMATE FOLLOW-UP</span>
           <span>BUILT FOR THE PERSON ANSWERING THE PHONE</span>
         </div>
         <div class="split-2">
           <div>
-            <h2 class="slide-h2">The website earns the call. Follow-up wins the job.</h2>
-            <p style="font-size:1.05rem;color:var(--ink-mid);max-width:56ch;">A clean mobile front door captures the emergency and replacement calls. Our free 1-page Plumbing Estimate Follow-Up Map keeps every open water heater or sewer estimate assigned to one owner with a clear callback date.</p>
-            <p class="unknowns-note"><strong>What we did not check (honest boundary):</strong> Single-viewport browser check at 390x844 on Nov 27, 2026 (no form submitted). Actual search rankings, traffic, call volume, and real-device Safari behavior remain unverified until checked together.</p>
+            <h2 class="slide-h2">A clean mobile front door makes reaching you simple. A 1-page sheet keeps open estimates visible.</h2>
+            <p style="font-size:1.05rem;color:var(--ink-mid);max-width:56ch;">After a water heater or sewer estimate goes out, a simple 1-page Plumbing Estimate Follow-Up Map (currently a draft concept for review) gives the desk one owner and one callback date per open quote.</p>
+            <p class="unknowns-note"><strong>What we did not check (honest boundary):</strong> Single-viewport browser check at 390x844 (desktop-identity user agent) on Nov 27, 2026; no form submitted. Actual handset Safari behavior, search rankings, traffic, and call volume remain unverified until checked together.</p>
           </div>
           <div class="followup-card">
-            <span class="mono" style="font-size:0.68rem;font-weight:700;color:var(--accent-dark);display:block;margin-bottom:0.4rem;">FREE RESOURCE FOR YOUR OFFICE</span>
-            <h3>Plumbing Estimate Follow-Up Map</h3>
-            <p>One clean page kept by the desk so every open estimate has a named owner, a callback due date, and one clear line on what happened. Free — no spam, no list.</p>
-            <a class="btn-primary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/plumbing-landing/" target="_blank" rel="noopener noreferrer">View / Request The Free Map ↗</a>
+            <span class="mono" style="font-size:0.68rem;font-weight:700;color:var(--accent-dark);display:block;margin-bottom:0.4rem;">ONE-PAGE OFFICE RESOURCE</span>
+            <h3>Plumbing Estimate Follow-Up Map (Draft Concept)</h3>
+            <p>One clean page kept by the desk so every open estimate has a named owner, a callback due date, and one clear line on what happened.</p>
+            <a class="btn-primary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/plumbing-landing/" target="_blank" rel="noopener noreferrer">Preview The Draft Map Concept ↗</a>
           </div>
         </div>
       </div>
@@ -333,7 +335,7 @@
               <li><strong>Contractor-Run Locally:</strong> Built by Jason Tierney in Hummelstown (27 years in the trades — landscaping, painting, and property maintenance).</li>
             </ul>
             <div class="cta-row">
-              <a class="btn-primary" href="mailto:jason@ugcjay.com?subject=Mike%20Leonard's%20Plumbing%20&%20Drain%20Cleaning%20—%2010-Minute%20Walkthrough">Reply to Jason for a 10-Min Walkthrough</a>
+              <a class="btn-primary" href="mailto:jason@ugcjay.com?subject=Mike%20Leonard%27s%20Plumbing%20%26%20Drain%20Cleaning%20%E2%80%94%2010-Minute%20Walkthrough">Reply to Jason for a 10-Min Walkthrough</a>
               <a class="btn-secondary" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/mike-leonard-plumbing-demo/" target="_blank" rel="noopener noreferrer">Re-Open Live Demo ↗</a>
             </div>
           </div>
@@ -343,7 +345,7 @@
             <p><strong>GetNewCustomers.com</strong></p>
             <p>284 Grandview Road, Hummelstown, PA 17036</p>
             <p>Email: <a href="mailto:jason@ugcjay.com" style="text-decoration:underline;">jason@ugcjay.com</a></p>
-            <p style="margin-top:1rem;font-size:0.82rem;color:rgba(249,248,244,0.6);">Need a copy for a partner? Hit <strong>Save / Print PDF</strong> in the top bar for a clean printable deck.</p>
+            <p class="no-print" style="margin-top:1rem;font-size:0.82rem;color:rgba(249,248,244,0.6);">Need a copy for a partner? Hit <strong>Save / Print PDF</strong> in the top bar for a clean printable deck.</p>
           </div>
         </div>
       </div>
