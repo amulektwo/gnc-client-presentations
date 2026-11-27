@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Executive Cinema Brief (v4) — Mike Leonard's Plumbing & Drain Cleaning | GetNewCustomers.com</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230A0B0E'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23F7F5F0' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23C36A3E'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --obsidian: #0A0B0E;
+      --obsidian-card: #13161B;
+      --bg: #F7F5F0;
+      --surface: #FFFFFF;
+      --surface-alt: #EFECE4;
+      --ink: #111315;
+      --ink-mid: #43474D;
+      --ink-soft: #6C7178;
+      --accent: #C36A3E;
+      --accent-dark: #9B4F2A;
+      --accent-tint: #FBF3EE;
+      --rule: rgba(17, 19, 21, 0.14);
+      --rule-strong: rgba(17, 19, 21, 0.28);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--obsidian); color: var(--ink); font-family: 'IBM Plex Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    body { background: var(--bg); color: var(--ink); line-height: 1.58; overflow-x: hidden; }
+    h1, h2, h3 { font-family: 'Bricolage Grotesque', sans-serif; letter-spacing: -0.032em; line-height: 1.06; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .mono { font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; }
+
+    /* Top Bar */
+    .deck-bar { position: sticky; top: 0; z-index: 50; background: rgba(10, 11, 14, 0.92); color: #F7F5F0; border-bottom: 1px solid rgba(247,245,240,0.14); backdrop-filter: blur(12px); }
+    .progress-track { height: 2px; width: 100%; background: rgba(247,245,240,0.08); }
+    .progress-fill { height: 100%; width: 0%; background: var(--accent); transition: width 70ms linear; }
+    .deck-bar-inner { max-width: 1240px; margin: 0 auto; padding: 0.62rem clamp(1rem, 3vw, 2.25rem); display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; }
+    .deck-id { display: flex; align-items: center; gap: 0.55rem; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; }
+    .deck-dot { width: 9px; height: 9px; background: var(--accent); flex-shrink: 0; }
+    .ver-pill { background: var(--accent); color: #FFFFFF; padding: 0.14rem 0.48rem; font-size: 0.58rem; }
+    .slide-nav { display: flex; gap: 0.15rem; overflow-x: auto; scrollbar-width: none; }
+    .slide-nav::-webkit-scrollbar { display: none; }
+    .slide-nav a { font-family: 'JetBrains Mono', monospace; font-size: 0.63rem; font-weight: 600; text-transform: uppercase; padding: 0.36rem 0.56rem; color: rgba(247,245,240,0.7); white-space: nowrap; border: 1px solid transparent; }
+    .slide-nav a:hover { color: #FFFFFF; border-color: rgba(247,245,240,0.28); }
+    .bar-actions { display: flex; gap: 0.35rem; align-items: center; }
+    .ver-link { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; font-weight: 600; text-transform: uppercase; padding: 0.38rem 0.52rem; border: 1px solid rgba(247,245,240,0.22); color: rgba(247,245,240,0.75); white-space: nowrap; }
+    .ver-link:hover { color: #FFFFFF; border-color: #FFFFFF; }
+    .pdf-btn { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; text-transform: uppercase; padding: 0.42rem 0.78rem; background: #F7F5F0; color: #0A0B0E; white-space: nowrap; }
+    .pdf-btn:hover { background: var(--accent); color: #FFFFFF; }
+
+    /* SLIDE 00 · FULL-BLEED 92VH HIGGSFIELD FILM STAGE */
+    .film-stage {
+      position: relative; min-height: min(92vh, 860px); display: flex; align-items: flex-end;
+      background: var(--obsidian); color: #FFFFFF; overflow: hidden; border-bottom: 2px solid var(--ink);
+    }
+    .film-bg { position: absolute; inset: 0; z-index: 0; }
+    .film-video, .film-poster {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      opacity: 0.9; filter: contrast(1.04) saturate(1.02);
+    }
+    .film-scrim {
+      position: absolute; inset: 0; z-index: 1;
+      background:
+        linear-gradient(90deg, rgba(10,11,14,0.88) 0%, rgba(10,11,14,0.52) 48%, rgba(10,11,14,0.12) 100%),
+        linear-gradient(180deg, rgba(10,11,14,0.35) 0%, rgba(10,11,14,0.08) 42%, rgba(10,11,14,0.92) 100%);
+    }
+    .film-content {
+      position: relative; z-index: 2; width: 100%; max-width: 1180px; margin: 0 auto;
+      padding: clamp(3.5rem, 7vw, 6rem) clamp(1.2rem, 3.5vw, 2.5rem) clamp(2.5rem, 5vw, 4rem);
+      display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; flex-wrap: wrap;
+    }
+    .film-copy { max-width: 720px; }
+    .film-eyebrow {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;
+      color: var(--accent); margin-bottom: 1.1rem; display: inline-flex; align-items: center; gap: 0.55rem;
+    }
+    .film-eyebrow::before { content: ""; width: 24px; height: 2px; background: var(--accent); }
+    .film-h1 { font-size: clamp(2.5rem, 5.4vw, 4.45rem); font-weight: 800; color: #FFFFFF; margin-bottom: 1.15rem; max-width: 16ch; text-shadow: 0 4px 24px rgba(0,0,0,0.45); }
+    .film-sub { font-size: clamp(1rem, 1.45vw, 1.2rem); color: rgba(247,245,240,0.86); max-width: 54ch; margin-bottom: 2rem; }
+    .film-actions { display: flex; gap: 0.85rem; flex-wrap: wrap; align-items: center; }
+    .film-meta { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 0.65rem; }
+    .film-credit { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: rgba(247,245,240,0.62); text-transform: uppercase; letter-spacing: 0.08em; }
+    .motion-toggle {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; text-transform: uppercase;
+      padding: 0.45rem 0.78rem; border: 1px solid rgba(247,245,240,0.35); color: #FFFFFF; background: rgba(10,11,14,0.6); backdrop-filter: blur(8px);
+    }
+    .motion-toggle:hover { border-color: var(--accent); }
+
+    /* Editorial Slides */
+    .slide { border-bottom: 1.5px solid var(--rule-strong); padding: clamp(3rem, 6vw, 5.25rem) 0; scroll-margin-top: 64px; }
+    .slide-alt { background: var(--surface-alt); }
+    .slide-dark { background: var(--obsidian); color: #F7F5F0; border-bottom-color: rgba(247,245,240,0.16); }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 clamp(1.1rem, 3.5vw, 2.5rem); }
+    .slide-kicker { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding-bottom: 0.85rem; margin-bottom: 1.85rem; border-bottom: 1px solid var(--rule-strong); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; color: var(--accent-dark); }
+    .slide-dark .slide-kicker { border-color: rgba(247,245,240,0.18); color: var(--accent); }
+    .action-h2 { font-size: clamp(1.75rem, 3.3vw, 2.65rem); font-weight: 800; margin-bottom: 1.65rem; max-width: 26ch; }
+    .slide-dark .action-h2 { color: #FFFFFF; }
+
+    /* Buttons */
+    .btn-primary, .btn-secondary { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.88rem 1.35rem; display: inline-flex; align-items: center; gap: 0.5rem; white-space: nowrap; transition: background 150ms ease, transform 150ms ease; }
+    .btn-primary { background: var(--accent); color: #FFFFFF; border: 1.5px solid var(--ink); }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-secondary { background: var(--surface); color: var(--ink); border: 1.5px solid var(--ink); }
+    .btn-secondary:hover { background: var(--surface-alt); }
+    .film-stage .btn-secondary, .slide-dark .btn-secondary { background: rgba(247,245,240,0.08); color: #FFFFFF; border-color: rgba(247,245,240,0.38); }
+    .film-stage .btn-secondary:hover, .slide-dark .btn-secondary:hover { background: rgba(247,245,240,0.16); }
+
+    /* SCR Grid */
+    .scr-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; margin-bottom: 1.75rem; }
+    .scr-card { background: var(--surface); border: 1.5px solid var(--ink); padding: 1.45rem; display: flex; flex-direction: column; gap: 0.6rem; }
+    .scr-card.is-res { background: var(--accent-tint); border-left: 5px solid var(--accent); }
+    .scr-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; color: var(--accent-dark); text-transform: uppercase; }
+    .scr-card p { font-size: 0.95rem; color: var(--ink-mid); }
+    .scr-card.is-res p { color: var(--ink); font-weight: 500; }
+    .decision-banner { background: var(--obsidian); color: #F7F5F0; padding: 1.3rem 1.55rem; display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+    .decision-banner strong { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--accent); text-transform: uppercase; display: block; margin-bottom: 0.25rem; }
+    .decision-banner p { font-size: 1rem; color: rgba(247,245,240,0.92); max-width: 68ch; }
+
+    /* SVG Exhibit */
+    .exhibit-box { background: var(--surface); border: 1.5px solid var(--ink); padding: 1.35rem; }
+    .exhibit-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.75rem; padding-bottom: 0.85rem; margin-bottom: 1rem; border-bottom: 1px solid var(--rule); }
+    .exhibit-head h3 { font-size: 1.12rem; }
+    .exhibit-svg-wrap { overflow-x: auto; }
+    .exhibit-source { margin-top: 0.9rem; padding-top: 0.75rem; border-top: 1px solid var(--rule); font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; color: var(--ink-soft); }
+
+    /* Dark Stage Before/After Phones + Interactive Wipe */
+    .compare-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+    .mode-group { display: inline-flex; border: 1px solid rgba(247,245,240,0.3); background: var(--obsidian-card); }
+    .mode-btn { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; padding: 0.58rem 0.95rem; border-right: 1px solid rgba(247,245,240,0.22); color: rgba(247,245,240,0.72); }
+    .mode-btn:last-child { border-right: 0; }
+    .mode-btn.active { background: var(--accent); color: #FFFFFF; }
+
+    .phones-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; align-items: start; }
+    .phone-card { background: var(--obsidian-card); border: 1px solid rgba(247,245,240,0.18); padding: 1.25rem; display: flex; flex-direction: column; gap: 0.9rem; }
+    .phone-card.is-after { border-color: var(--accent); border-width: 1.5px; }
+    .phone-head { display: flex; justify-content: space-between; align-items: center; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; color: #FFFFFF; }
+    .phone-badge { padding: 0.22rem 0.55rem; background: rgba(247,245,240,0.1); border: 1px solid rgba(247,245,240,0.25); }
+    .phone-card.is-after .phone-badge { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
+    .phone-bezel { max-width: 310px; margin: 0 auto; border: 3px solid rgba(247,245,240,0.22); border-radius: 16px; overflow: hidden; background: #000000; box-shadow: 0 20px 50px rgba(0,0,0,0.6); }
+    .phone-bezel img { width: 100%; height: auto; display: block; }
+    .phone-cap { font-size: 0.86rem; color: rgba(247,245,240,0.78); border-top: 1px solid rgba(247,245,240,0.14); padding-top: 0.75rem; }
+
+    .wipe-stage { display: none; background: var(--obsidian-card); border: 1px solid rgba(247,245,240,0.2); padding: 1.65rem; margin-bottom: 1.5rem; text-align: center; }
+    .wipe-stage.is-active { display: block; }
+    .wipe-phone { position: relative; max-width: 340px; margin: 0 auto 1rem; border: 3px solid rgba(247,245,240,0.3); border-radius: 16px; overflow: hidden; background: #000000; aspect-ratio: 390 / 844; user-select: none; box-shadow: 0 24px 60px rgba(0,0,0,0.65); }
+    .wipe-phone img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+    .wipe-after-wrap { position: absolute; inset: 0; clip-path: inset(0 0 0 50%); }
+    .wipe-divider { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: var(--accent); z-index: 4; pointer-events: none; }
+    .wipe-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 36px; height: 36px; border-radius: 50%; background: var(--accent); border: 2px solid #FFFFFF; color: #FFFFFF; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 700; display: grid; place-items: center; z-index: 5; pointer-events: none; }
+    .wipe-slider { width: min(340px, 100%); accent-color: var(--accent); cursor: ew-resize; }
+    .wipe-labels { max-width: 340px; margin: 0.5rem auto 0; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; font-weight: 700; color: rgba(247,245,240,0.78); text-transform: uppercase; }
+
+    .task-strip { background: rgba(247,245,240,0.06); border: 1px solid rgba(247,245,240,0.22); border-left: 5px solid var(--accent); padding: 1.25rem 1.45rem; display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+    .task-strip .t-label { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; color: var(--accent); text-transform: uppercase; display: block; margin-bottom: 0.25rem; }
+    .task-strip .t-q { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.3rem; font-weight: 700; color: #FFFFFF; margin-bottom: 0.35rem; }
+    .task-strip p { font-size: 0.9rem; color: rgba(247,245,240,0.82); max-width: 68ch; }
+
+    /* Tables, Calculator, Roadmap */
+    .table-wrap { overflow-x: auto; border: 1.5px solid var(--ink); background: var(--surface); margin-bottom: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 0.88rem; }
+    th { background: var(--obsidian); color: #F7F5F0; text-align: left; font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; text-transform: uppercase; padding: 0.82rem 0.95rem; }
+    td { padding: 0.84rem 0.95rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    tr:last-child td { border-bottom: 0; }
+    .blank-row td { height: 42px; background: #FFFDF8; }
+
+    .calc-details { border: 1.5px solid var(--ink); background: var(--surface); margin-top: 1.5rem; }
+    .calc-details summary { padding: 1rem 1.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; cursor: pointer; background: var(--surface-alt); list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    .calc-details summary::-webkit-details-marker { display: none; }
+    .calc-body { padding: 1.25rem; border-top: 1px solid var(--rule-strong); }
+    .calc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
+    .calc-field label { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; font-weight: 700; color: var(--ink-mid); text-transform: uppercase; margin-bottom: 0.35rem; }
+    .calc-field input { width: 100%; padding: 0.65rem 0.75rem; border: 1.5px solid var(--ink); font-family: 'JetBrains Mono', monospace; font-size: 0.92rem; background: #FFFFFF; }
+    .calc-out { background: var(--accent-tint); border: 1.5px solid var(--ink); padding: 1rem 1.15rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .calc-val { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.65rem; font-weight: 800; color: var(--ink); }
+    .calc-warn { font-size: 0.8rem; color: var(--ink-soft); margin-top: 0.75rem; }
+
+    .roadmap-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-bottom: 1.75rem; }
+    .gate-card { background: var(--surface); border: 1.5px solid var(--ink); padding: 1.2rem; display: flex; flex-direction: column; gap: 0.55rem; }
+    .gate-win { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; color: var(--accent-dark); }
+    .gate-card h3 { font-size: 1.05rem; }
+    .gate-card p { font-size: 0.84rem; color: var(--ink-mid); }
+    .gate-foot { margin-top: auto; padding-top: 0.6rem; border-top: 1px dashed var(--rule-strong); font-size: 0.8rem; color: var(--ink); }
+    .gate-foot b { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: var(--accent-dark); display: block; margin-bottom: 0.15rem; }
+
+    .close-box { background: var(--obsidian); color: #F7F5F0; padding: 1.55rem; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
+    .close-box h3 { color: #FFFFFF; font-size: 1.35rem; margin-bottom: 0.35rem; }
+    .close-box p { color: rgba(247,245,240,0.82); font-size: 0.93rem; max-width: 62ch; }
+    .appendix-block { padding-top: 1.5rem; border-top: 2px solid var(--ink); }
+    .appendix-note { font-size: 0.82rem; color: var(--ink-soft); margin-top: 0.85rem; }
+
+    [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), transform 520ms cubic-bezier(0.22, 1, 0.36, 1); }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .film-video { display: none !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+    }
+    @media (max-width: 900px) {
+      .scr-grid, .phones-grid, .calc-grid, .roadmap-grid { grid-template-columns: 1fr; }
+      .film-meta { align-items: flex-start; text-align: left; }
+    }
+    @media print {
+      .deck-bar, .no-print, .film-video, .wipe-stage { display: none !important; }
+      .film-stage { min-height: auto; background: #FFFFFF !important; color: #111315 !important; padding: 1.5rem 0; }
+      .film-bg, .film-scrim { display: none !important; }
+      .film-stage *, .slide-dark *, .decision-banner *, .close-box * { color: #111315 !important; }
+      .slide-dark, .phone-card, .task-strip, .decision-banner, .close-box { background: #FFFFFF !important; border: 1.5px solid #111315 !important; }
+      .phones-grid { display: grid !important; grid-template-columns: repeat(2, 1fr) !important; }
+      .slide { page-break-after: always; padding: 1.25rem 0; border-bottom: none; }
+      .phone-bezel { max-width: 230px; box-shadow: none; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="deck-bar">
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="deck-bar-inner">
+      <div class="deck-id">
+        <span class="deck-dot" aria-hidden="true"></span>
+        <span>Mike Leonard's Plumbing & Drain Cleaning</span>
+        <span class="ver-pill">★ V4 HIGGSFIELD</span>
+      </div>
+      <nav class="slide-nav" aria-label="Briefing sections">
+        <a href="#s1">01 Summary</a>
+        <a href="#s2">02 Exhibit</a>
+        <a href="#s3">03 Before / After</a>
+        <a href="#s4">04 Options</a>
+        <a href="#s5">05 14-Day Gates</a>
+        <a href="#appendix">Appendix</a>
+      </nav>
+      <div class="bar-actions">
+        <a class="ver-link" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/presentations/mike-leonard-plumbing/">v1</a>
+        <a class="ver-link" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/presentations/v2/mike-leonard-plumbing/">v2</a>
+        <a class="ver-link" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/presentations/v3/mike-leonard-plumbing/">v3</a>
+        <button type="button" class="pdf-btn" onclick="window.print()">Save / Print PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- FULL-SCREEN HIGGSFIELD FILM STAGE -->
+    <section class="film-stage" id="top">
+      <div class="film-bg" aria-hidden="true">
+        <img class="film-poster" src="../../v3/assets/mike-poster.jpg" alt="" />
+        <video class="film-video" id="heroVideo" poster="../../v3/assets/mike-poster.jpg" muted loop playsinline autoplay preload="auto">
+          <source src="../assets/mike-v4.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="film-scrim" aria-hidden="true"></div>
+      <div class="film-content">
+        <div class="film-copy">
+          <div class="film-eyebrow">PRIVATE EXECUTIVE BRIEFING · PLUMBING & DRAIN · HERSHEY, PA</div>
+          <h1 class="film-h1">Check the clipped request path on your phone before choosing a fix.</h1>
+          <p class="film-sub">Directly observed 390×844 mobile clipping — verify on your own phone before choosing a fix.</p>
+          <div class="film-actions no-print">
+            <a class="btn-primary" href="#s1">Enter Executive Brief &darr;</a>
+            <a class="btn-secondary" href="#s3">Jump To Before / After</a>
+          </div>
+        </div>
+        <div class="film-meta no-print">
+          <span class="film-credit">HIGGSFIELD KLING 3.0 CINEMA · PREPARED NOV 27, 2026</span>
+          <button type="button" class="motion-toggle" id="motionToggle" aria-pressed="false">Pause Film</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 01: EXECUTIVE SUMMARY (SCR PYRAMID) -->
+    <section id="s1" class="slide">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>01 / EXECUTIVE SUMMARY (SITUATION · COMPLICATION · RESOLUTION)</span>
+          <span>Plumbing & Drain · Hershey, PA · PREPARED BY GETNEWCUSTOMERS.COM</span>
+        </div>
+        <h2 class="action-h2" data-reveal>The smallest, cleanest first move supported by public evidence.</h2>
+        <div class="scr-grid">
+          <article class="scr-card" data-reveal>
+            <span class="scr-tag">01 · Situation (Baseline)</span>
+            <p>Mike Leonard's live homepage publishes LocalBusiness schema and serves Hershey, PA (with an emergency-call instruction on its callback page).</p>
+          </article>
+          <article class="scr-card" data-reveal style="transition-delay:80ms;">
+            <span class="scr-tag">02 · Complication (Observed)</span>
+            <p>In a 390×844 desktop-identity browser check, the homepage rendered 768px wide — visibly clipping right-edge hero text — while a cookie banner covered the lower screen and left no readable phone number or request button above the fold.</p>
+          </article>
+          <article class="scr-card is-res" data-reveal style="transition-delay:160ms;">
+            <span class="scr-tag">03 · Resolution (Bounded First Move)</span>
+            <p>Reproduce the finding together on your own phone first (with the cookie panel shown and dismissed). Only scope a mobile fix once we confirm what real callers see on an actual handset.</p>
+          </article>
+        </div>
+        <div class="decision-banner" data-reveal>
+          <div>
+            <strong>Decision On The Screen Today</strong>
+            <p>Pull up mikeleonardsplumbing.com on your phone on Zoom — confirm whether clipping and the cookie overlay reproduce before deciding on any change.</p>
+          </div>
+          <a class="btn-primary no-print" href="#s2">Inspect Exhibit 01 &darr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 02: INLINE SVG EXHIBIT -->
+    <section id="s2" class="slide slide-alt">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>02 / PRIMARY EVIDENCE EXHIBIT</span>
+          <span>LIVE SITE: https://www.mikeleonardsplumbing.com/</span>
+        </div>
+        <h2 class="action-h2" data-reveal>Exhibit 01 · Measured 768px document width vs. 390px mobile viewport cutoff.</h2>
+        <div class="exhibit-box" data-reveal>
+          <div class="exhibit-head">
+            <h3>Directly Measured Mobile Check (Zero Modeled Traffic or Call Claims)</h3>
+            <span class="mono" style="font-size:0.65rem;color:var(--ink-soft);">PRINT &amp; ZOOM SAFE SVG</span>
+          </div>
+          <div class="exhibit-svg-wrap">
+            
+<svg viewBox="0 0 920 290" width="100%" role="img" aria-label="Mike Leonard Plumbing 768px rendered width versus 390px mobile viewport cutoff" xmlns="http://www.w3.org/2000/svg" style="display:block;font-family:'IBM Plex Sans',sans-serif;">
+  <rect width="920" height="290" fill="#FFFFFF"/>
+  <text x="24" y="30" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700" fill="#6C7178" letter-spacing="1">ZERO-BASED HORIZONTAL WIDTH SCALE (0 TO 800 CSS PX · SINGLE-VIEWPORT TEST)</text>
+
+  <!-- Scale axis: x=24 to x=824 represents 0 to 800px (1px = 1px!) -->
+  <line x1="24" y1="54" x2="824" y2="54" stroke="#111315" stroke-width="1"/>
+  <text x="24" y="47" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#6C7178">0 px</text>
+  <text x="224" y="47" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#6C7178">200 px</text>
+  <text x="414" y="47" font-family="JetBrains Mono,monospace" font-size="9.5" font-weight="700" fill="#9B4F2A">390 px EDGE</text>
+  <text x="624" y="47" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#6C7178">600 px</text>
+  <text x="792" y="47" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#6C7178">768 px</text>
+
+  <!-- 390px vertical cutoff line at x = 24 + 390 = 414 -->
+  <line x1="414" y1="54" x2="414" y2="236" stroke="#C36A3E" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <!-- Bar 1: Mobile Viewport (390px) -->
+  <text x="24" y="82" font-size="12" font-weight="700" fill="#111315">Phone Viewport Tested (390 × 844)</text>
+  <rect x="24" y="92" width="390" height="36" fill="#111315"/>
+  <text x="36" y="114" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700" fill="#FFFFFF">390 CSS PX · VISIBLE PHONE SCREEN</text>
+
+  <!-- Bar 2: Rendered Homepage (768px) -->
+  <text x="24" y="158" font-size="12" font-weight="700" fill="#111315">Measured Live Homepage Document Width (mikeleonardsplumbing.com)</text>
+  <rect x="24" y="168" width="390" height="40" fill="#F1EFE8" stroke="#111315" stroke-width="1.5"/>
+  <text x="36" y="192" font-family="JetBrains Mono,monospace" font-size="10.5" fill="#111315">INSIDE 390PX SCREEN (LOWER SCREEN COVERED BY COOKIE PANEL)</text>
+  <rect x="414" y="168" width="378" height="40" fill="#FBF3EE" stroke="#C36A3E" stroke-width="2"/>
+  <text x="426" y="192" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700" fill="#9B4F2A">+378 PX PAST RIGHT EDGE (768 PX TOTAL · HERO TEXT CLIPPED)</text>
+
+  <!-- Interpretation boundary -->
+  <text x="24" y="256" font-size="11.5" fill="#43474D">Observed in one 390×844 desktop-identity browser test (scale 1). Banner height, CTA depth, and concept width were not separately measured.</text>
+  <text x="24" y="274" font-size="11" fill="#6C7178">Reproduce on the owner's actual phone first (with cookie banner shown and dismissed) before authorizing a rebuild. Peer example: Zimmerman shows phone + scheduling link near top.</text>
+</svg>
+
+          </div>
+          <div class="exhibit-source">Source: Single-viewport 390×844 desktop-identity browser test (scale 1) of mikeleonardsplumbing.com, Nov 27, 2026.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 03: DARK STAGE BEFORE VS AFTER + INTERACTIVE WIPE -->
+    <section id="s3" class="slide slide-dark">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>03 / REAL 390×844 BEFORE VS. PRIVATE PREVIEW</span>
+          <span>SIDE-BY-SIDE &amp; INTERACTIVE WIPE SLIDER</span>
+        </div>
+        <div class="compare-head">
+          <h2 class="action-h2" style="margin-bottom:0;">One customer task — test the live screen beside the preview.</h2>
+          <div class="mode-group no-print" role="group" aria-label="Choose comparison view">
+            <button type="button" class="mode-btn active" data-mode="split">Side-by-Side</button>
+            <button type="button" class="mode-btn" data-mode="wipe">Interactive Wipe</button>
+          </div>
+        </div>
+
+        <div class="phones-grid" id="splitView" data-reveal>
+          <figure class="phone-card">
+            <div class="phone-head">
+              <span>Live Site Today</span>
+              <span class="phone-badge">390 × 844 CAPTURE</span>
+            </div>
+            <div class="phone-bezel">
+              <img src="../../v2/assets/mike-live-390.png" alt="Live 390 by 844 mobile screenshot of Mike Leonard's Plumbing & Drain Cleaning" loading="lazy" />
+            </div>
+            <figcaption class="phone-cap">LIVE TODAY · 390×844 CAPTURE (NOV 27, 2026) — Right-edge hero copy clipped off-screen; cookie panel covers the lower portion with no readable phone/CTA.</figcaption>
+          </figure>
+          <figure class="phone-card is-after">
+            <div class="phone-head">
+              <span>Private Concept Preview</span>
+              <span class="phone-badge">PRIVATE PREVIEW</span>
+            </div>
+            <div class="phone-bezel">
+              <img src="../../v2/assets/mike-demo-390.png" alt="Private 390 by 844 concept redesign preview for Mike Leonard's Plumbing & Drain Cleaning" loading="lazy" />
+            </div>
+            <figcaption class="phone-cap">PRIVATE PREVIEW · 390×844 CAPTURE — Prominent (717) 533-4499 header, unclipped headline, and clear request-form link.</figcaption>
+          </figure>
+        </div>
+
+        <div class="wipe-stage no-print" id="wipeView">
+          <div class="wipe-phone">
+            <img src="../../v2/assets/mike-live-390.png" alt="Live site capture" />
+            <div class="wipe-after-wrap" id="wipeAfter">
+              <img src="../../v2/assets/mike-demo-390.png" alt="Private concept preview capture" />
+            </div>
+            <div class="wipe-divider" id="wipeDiv"></div>
+            <div class="wipe-handle" id="wipeHandle">&harr;</div>
+          </div>
+          <input type="range" min="0" max="100" value="50" class="wipe-slider" id="wipeSlider" aria-label="Drag to wipe between live site and private preview" />
+          <div class="wipe-labels">
+            <span>&larr; Live Site Today</span>
+            <span>Private Preview &rarr;</span>
+          </div>
+        </div>
+
+        <div class="task-strip" data-reveal>
+          <div>
+            <span class="t-label">Live Zoom Customer Task &amp; Pass Condition</span>
+            <div class="t-q">“How would you ask for a callback from your phone?”</div>
+            <p>Pass condition: Reproduce on the owner's handset first. Any proposed fix must show unclipped hero text, a visible callback or estimate route (using the office's preferred wording), and zero sideways overflow with the consent panel both shown and dismissed.</p>
+          </div>
+          <a class="btn-primary no-print" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/mike-leonard-plumbing-demo/" target="_blank" rel="noopener noreferrer">Open Interactive Preview ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 04: DECISION MATRIX + BLANK SHEET + CALCULATOR -->
+    <section id="s4" class="slide slide-alt">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>04 / OWNER CHOICE &amp; OPTIONAL FOLLOW-UP AID</span>
+          <span>EXPLICIT SCOPE BOUNDARY</span>
+        </div>
+        <h2 class="action-h2" data-reveal>Three clear paths on Zoom — you choose what a “yes” authorizes.</h2>
+        <div class="table-wrap" data-reveal>
+          <table>
+            <thead>
+              <tr>
+                <th>Decision On Zoom</th>
+                <th>Best Fit</th>
+                <th>What The Owner Is Agreeing To</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Option A · Keep current setup</strong></td>
+                <td>The current mobile route works for your shop, or the observation fails to reproduce.</td>
+                <td>Close the discussion cleanly.</td>
+              </tr>
+              <tr>
+                <td><strong>Option B · Scope the contact-path fix</strong></td>
+                <td>You confirm the mobile task matters and want one bounded front-door improvement.</td>
+                <td>Pick 1 page, 1 contact route, and 1 acceptance test for a written scope.</td>
+              </tr>
+              <tr>
+                <td><strong>Option C · Scope fix + desk follow-up trial</strong></td>
+                <td>You also want a clearer way for the office to track open estimates.</td>
+                <td>Add the 1-page blank follow-up sheet below and name one desk lead to try it.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="exhibit-box" style="margin-bottom:1.25rem;" data-reveal>
+          <div class="exhibit-head">
+            <h3>PROPOSED DESK SHEET (UNAPPROVED CONVERSATION AID)</h3>
+            <span class="mono" style="font-size:0.65rem;color:var(--accent-dark);">1 ROW PER OPEN QUOTE · NO SOFTWARE</span>
+          </div>
+          <p style="font-size:0.9rem;color:var(--ink-mid);margin-bottom:0.85rem;">Proposed concept only — not a finished or approved resource. Review the blank 1-row structure below only if your office wants a simpler way to track open estimates.</p>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Quote Ref</th>
+                  <th>Named Owner</th>
+                  <th>Next Action</th>
+                  <th>Callback Due Date</th>
+                  <th>Disposition</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="blank-row">
+                  <td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <details class="calc-details" data-reveal>
+          <summary>
+            <span>Optional · Estimate Scenario Calculator (Illustrative · Your Numbers Only)</span>
+            <span class="no-print">Expand / Collapse +</span>
+          </summary>
+          <div class="calc-body">
+            <p style="font-size:0.86rem;color:var(--ink-mid);">
+              <strong>Illustrative · your numbers.</strong> Enter your own shop estimates below. Starts blank; calculates locally in your browser with zero storage or transmission.
+            </p>
+            <div class="calc-grid">
+              <div class="calc-field">
+                <label for="openEst">Open Estimates (Your Period)</label>
+                <input id="openEst" type="number" min="0" step="1" placeholder="e.g. 20" inputmode="numeric" />
+              </div>
+              <div class="calc-field">
+                <label for="hypWins">Hypothetical Wins (&le; Open)</label>
+                <input id="hypWins" type="number" min="0" step="1" placeholder="e.g. 2" inputmode="numeric" />
+              </div>
+              <div class="calc-field">
+                <label for="avgVal">Your Avg Job Value ($)</label>
+                <input id="avgVal" type="number" min="0" step="any" placeholder="e.g. 2500" inputmode="decimal" />
+              </div>
+            </div>
+            <div class="calc-out">
+              <div>
+                <span class="mono" style="font-size:0.65rem;color:var(--accent-dark);display:block;">ILLUSTRATIVE SCENARIO GROSS BOOKED VALUE (HYPOTHETICAL WINS &times; AVG JOB VALUE)</span>
+                <div class="calc-val" id="calcResult">Enter valid numbers above</div>
+              </div>
+              <button type="button" class="btn-secondary no-print" id="calcClear">Clear Inputs</button>
+            </div>
+            <p class="calc-warn">
+              <strong>Strict boundary:</strong> This calculation reflects only the hypothetical wins you entered. Incremental wins attributable to follow-up, profit margins, ROI, and any service fees remain unknown.
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- SLIDE 05: 14-DAY GATES + APPENDIX -->
+    <section id="s5" class="slide">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>05 / CONDITIONAL 14-DAY REVIEW SEQUENCE (AFTER WRITTEN SCOPE)</span>
+          <span>DAY 14 IS A REVIEW GATE — NO LAUNCH COMMITMENT</span>
+        </div>
+        <h2 class="action-h2" data-reveal>Four bounded gates before any live site change is ever authorized.</h2>
+        <div class="roadmap-grid">
+          <article class="gate-card" data-reveal>
+            <span class="gate-win">DAYS 1–2</span>
+            <h3>Baseline &amp; Scope Lock</h3>
+            <p>Owner selects 1 service, contact destination, and office reviewer. Jason and reviewer reproduce the live baseline together.</p>
+            <div class="gate-foot"><b>GATE 01</b>Agree on page, device state, and pass condition. Stop or rescope if the finding fails to reproduce.</div>
+          </article>
+          <article class="gate-card" data-reveal style="transition-delay:70ms;">
+            <span class="gate-win">DAYS 3–5</span>
+            <h3>Private Prototype</h3>
+            <p>Jason builds the agreed contact-path change in a separate private preview URL — zero changes to your live domain.</p>
+            <div class="gate-foot"><b>GATE 02</b>Owner confirms exact wording, hours, phone destination, and any service descriptions.</div>
+          </article>
+          <article class="gate-card" data-reveal style="transition-delay:140ms;">
+            <span class="gate-win">DAYS 6–10</span>
+            <h3>Handset Verification</h3>
+            <p>Test prototype at 390×844 and on the agreed handset. Desk lead tries the 1-page sheet only if Option C was chosen.</p>
+            <div class="gate-foot"><b>GATE 03</b>Log pass/fail and discrepancies using inert test controls and fictional reference IDs.</div>
+          </article>
+          <article class="gate-card" data-reveal style="transition-delay:210ms;">
+            <span class="gate-win">DAYS 11–14</span>
+            <h3>Before / After Gate</h3>
+            <p>Owner tests the exact same customer task before and after, plus reviews any unresolved items.</p>
+            <div class="gate-foot"><b>GATE 04</b>Accept, request revision, or stop. Any production work requires separate written authorization and terms.</div>
+          </article>
+        </div>
+
+        <div class="close-box" data-reveal>
+          <div>
+            <h3>Next Question On Our Call</h3>
+            <p>“Which option fits your shop? If you want a written scope, which page should we focus on, who owns incoming requests, and who should review the prototype?”</p>
+            <p style="margin-top:0.55rem;font-size:0.82rem;color:rgba(247,245,240,0.62);">Prepared by Jason C. Tierney · GetNewCustomers.com · jason@ugcjay.com</p>
+          </div>
+          <a class="btn-primary no-print" href="mailto:jason@ugcjay.com?subject=Mike%20Leonard%27s%20Plumbing%20%26%20Drain%20Cleaning%20%E2%80%94%20V4%20Cinema%20Brief%20Response">Email Jason Your Chosen Path</a>
+        </div>
+
+        <div id="appendix" class="appendix-block">
+          <div class="slide-kicker" style="margin-bottom:1.1rem;">
+            <span>APPENDIX / LOCAL PEER CONTEXT &amp; AUDIT BOUNDARIES</span>
+            <span>SELECTIVE DESIGN EXAMPLES — NOT PROOF OF CONVERSION</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Local Shop</th>
+                  <th>Structural / Width Check</th>
+                  <th>First Mobile Screen Observation</th>
+                  <th>Technical / Form Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Mike Leonard's (Live)</td><td>768px rendered width (clipped)</td><td>Cookie panel covers lower screen; no clear phone/CTA</td><td>LocalBusiness JSON-LD present; form labeled Request Call Back</td></tr>
+<tr><td>Zimmerman Plumbing</td><td>Peer set (2 unnamed peers fit 390px)</td><td>(717) 696-1042 + Schedule a Service visible</td><td>Central PA + free estimates in meta</td></tr>
+<tr><td>Central Penn Plumbing</td><td>Peer set (2 unnamed peers fit 390px)</td><td>Click-to-call 717-591-1344 near top</td><td>Mechanicsburg meta; no LocalBusiness/Plumber JSON-LD on homepage</td></tr>
+<tr><td>C.F. Acri & Son</td><td>Peer set (2 unnamed peers fit 390px)</td><td>Explicit Res/Com estimate links visible</td><td>No meta description; no LocalBusiness/Plumber JSON-LD on homepage</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="appendix-note"><strong>What we did not check (honest boundary):</strong> Single-viewport 390×844 desktop-identity browser test on Nov 27, 2026 (no form submitted). Real-handset Safari behavior, search rankings, traffic, call volume, and form delivery remain unverified until tested together.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const fill = document.getElementById('progressFill');
+      function syncProgress() {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
+        if (fill) fill.style.width = pct.toFixed(1) + '%';
+      }
+      window.addEventListener('scroll', syncProgress, { passive: true });
+      syncProgress();
+
+      const vid = document.getElementById('heroVideo');
+      const mBtn = document.getElementById('motionToggle');
+      if (vid && mBtn) {
+        mBtn.addEventListener('click', () => {
+          if (vid.paused) {
+            vid.play().catch(() => {});
+            mBtn.textContent = 'Pause Film';
+            mBtn.setAttribute('aria-pressed', 'false');
+          } else {
+            vid.pause();
+            mBtn.textContent = 'Play Film';
+            mBtn.setAttribute('aria-pressed', 'true');
+          }
+        });
+      }
+
+      const reveals = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.08 });
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      const splitEl = document.getElementById('splitView');
+      const wipeEl = document.getElementById('wipeView');
+      document.querySelectorAll('.mode-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const isWipe = btn.dataset.mode === 'wipe';
+          document.querySelectorAll('.mode-btn').forEach((b) => b.classList.toggle('active', b === btn));
+          if (splitEl) splitEl.style.display = isWipe ? 'none' : 'grid';
+          if (wipeEl) wipeEl.classList.toggle('is-active', isWipe);
+        });
+      });
+
+      const slider = document.getElementById('wipeSlider');
+      const afterWrap = document.getElementById('wipeAfter');
+      const divLine = document.getElementById('wipeDiv');
+      const handle = document.getElementById('wipeHandle');
+      if (slider && afterWrap && divLine && handle) {
+        const syncWipe = () => {
+          const v = Number(slider.value);
+          afterWrap.style.clipPath = `inset(0 0 0 ${v}%)`;
+          divLine.style.left = v + '%';
+          handle.style.left = v + '%';
+        };
+        slider.addEventListener('input', syncWipe);
+        syncWipe();
+      }
+
+      const openEl = document.getElementById('openEst');
+      const winsEl = document.getElementById('hypWins');
+      const valEl = document.getElementById('avgVal');
+      const outEl = document.getElementById('calcResult');
+      const clrEl = document.getElementById('calcClear');
+
+      function updateCalc() {
+        const oStr = openEl.value.trim();
+        const wStr = winsEl.value.trim();
+        const vStr = valEl.value.trim();
+        if (oStr === '' || wStr === '' || vStr === '') {
+          outEl.textContent = 'Enter valid numbers above';
+          return;
+        }
+        const o = Number(oStr), w = Number(wStr), v = Number(vStr);
+        const valid = Number.isSafeInteger(o) && o >= 0 && Number.isSafeInteger(w) && w >= 0 && w <= o && Number.isFinite(v) && v >= 0;
+        const gross = valid ? w * v : NaN;
+        if (!valid || !Number.isFinite(gross)) {
+          outEl.textContent = 'Check inputs (safe whole counts, wins <= open, finite value >= 0)';
+          return;
+        }
+        outEl.textContent = '$' + gross.toLocaleString('en-US', { maximumFractionDigits: 2 }) + ' (illustrative gross)';
+      }
+
+      function clearAll() {
+        openEl.value = ''; winsEl.value = ''; valEl.value = '';
+        updateCalc();
+      }
+
+      [openEl, winsEl, valEl].forEach((el) => el.addEventListener('input', updateCalc));
+      clrEl.addEventListener('click', clearAll);
+      window.addEventListener('pagehide', clearAll);
+    })();
+  </script>
+</body>
+</html>
