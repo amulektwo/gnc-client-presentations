@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Executive Cinema Brief (v3) — JPB Landscaping | GetNewCustomers.com</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111315'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23F9F8F4' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23B4532A'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F9F8F4;
+      --surface: #FFFFFF;
+      --surface-alt: #F1EFE8;
+      --ink: #111315;
+      --ink-mid: #43474D;
+      --ink-soft: #6C7178;
+      --accent: #B4532A;
+      --accent-dark: #8C3D1C;
+      --accent-tint: #FAF1EC;
+      --rule: rgba(17, 19, 21, 0.14);
+      --rule-strong: rgba(17, 19, 21, 0.28);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    body { background: var(--bg); color: var(--ink); line-height: 1.58; overflow-x: hidden; }
+    h1, h2, h3 { font-family: 'Bricolage Grotesque', sans-serif; letter-spacing: -0.03em; line-height: 1.08; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .mono { font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; }
+
+    /* Top Deck Bar + Scroll Progress Hairline */
+    .deck-bar { position: sticky; top: 0; z-index: 40; background: rgba(17, 19, 21, 0.94); color: #F9F8F4; border-bottom: 1px solid rgba(249,248,244,0.16); backdrop-filter: blur(10px); }
+    .progress-track { height: 2px; width: 100%; background: rgba(249,248,244,0.1); }
+    .progress-fill { height: 100%; width: 0%; background: var(--accent); transition: width 80ms linear; }
+    .deck-bar-inner { max-width: 1200px; margin: 0 auto; padding: 0.62rem clamp(1rem, 3vw, 2.25rem); display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; }
+    .deck-id { display: flex; align-items: center; gap: 0.55rem; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; }
+    .deck-dot { width: 9px; height: 9px; background: var(--accent); flex-shrink: 0; }
+    .ver-pill { background: var(--accent); color: #FFFFFF; padding: 0.14rem 0.45rem; font-size: 0.6rem; }
+    .slide-nav { display: flex; gap: 0.15rem; overflow-x: auto; scrollbar-width: none; }
+    .slide-nav::-webkit-scrollbar { display: none; }
+    .slide-nav a { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; font-weight: 600; text-transform: uppercase; padding: 0.38rem 0.58rem; color: rgba(249,248,244,0.72); white-space: nowrap; border: 1px solid transparent; }
+    .slide-nav a:hover { color: #FFFFFF; border-color: rgba(249,248,244,0.28); }
+    .bar-actions { display: flex; gap: 0.4rem; align-items: center; }
+    .ver-link { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 600; text-transform: uppercase; padding: 0.4rem 0.58rem; border: 1px solid rgba(249,248,244,0.25); color: rgba(249,248,244,0.78); white-space: nowrap; }
+    .ver-link:hover { color: #FFFFFF; border-color: #FFFFFF; }
+    .pdf-btn { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; font-weight: 700; text-transform: uppercase; padding: 0.44rem 0.78rem; background: #F9F8F4; color: #111315; white-space: nowrap; }
+    .pdf-btn:hover { background: var(--accent); color: #FFFFFF; }
+
+    /* CINEMA HERO SLIDE 01 */
+    .cinema-hero {
+      position: relative; overflow: hidden; background: #0D0F12; color: #F9F8F4;
+      border-bottom: 2px solid var(--ink); padding: clamp(3.2rem, 6.5vw, 5.5rem) 0 clamp(2.8rem, 5vw, 4.5rem);
+      scroll-margin-top: 60px;
+    }
+    .cinema-bg { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
+    .cinema-video, .cinema-poster {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      opacity: 0.44; filter: contrast(1.06) saturate(0.92);
+    }
+    .cinema-scrim {
+      position: absolute; inset: 0; z-index: 1;
+      background: linear-gradient(180deg, rgba(13,15,18,0.82) 0%, rgba(13,15,18,0.68) 45%, rgba(13,15,18,0.94) 100%);
+    }
+    .cinema-inner { position: relative; z-index: 2; max-width: 1140px; margin: 0 auto; padding: 0 clamp(1.1rem, 3.5vw, 2.5rem); }
+
+    .cinema-kicker {
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+      padding-bottom: 0.85rem; margin-bottom: 1.85rem; border-bottom: 1px solid rgba(249,248,244,0.2);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; font-weight: 700; text-transform: uppercase; color: var(--accent);
+    }
+    .motion-toggle {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; text-transform: uppercase;
+      padding: 0.32rem 0.6rem; border: 1px solid rgba(249,248,244,0.35); color: rgba(249,248,244,0.86); background: rgba(13,15,18,0.55);
+    }
+    .motion-toggle:hover { border-color: var(--accent); color: #FFFFFF; }
+
+    .action-h1 { font-size: clamp(2.25rem, 4.9vw, 3.9rem); font-weight: 800; margin-bottom: 1.85rem; max-width: 19ch; color: #FFFFFF; }
+    .action-h2 { font-size: clamp(1.65rem, 3.1vw, 2.45rem); font-weight: 800; margin-bottom: 1.5rem; max-width: 28ch; }
+
+    /* Glass SCR Cards on Cinema Hero */
+    .scr-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.15rem; margin-bottom: 1.65rem; }
+    .scr-card {
+      background: rgba(17, 19, 21, 0.72); border: 1px solid rgba(249,248,244,0.22); backdrop-filter: blur(12px);
+      padding: 1.35rem; display: flex; flex-direction: column; gap: 0.55rem;
+    }
+    .scr-card.is-res { background: rgba(249, 248, 244, 0.96); color: var(--ink); border: 1.5px solid #FFFFFF; border-left: 5px solid var(--accent); }
+    .scr-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; font-weight: 700; color: var(--accent); text-transform: uppercase; }
+    .scr-card.is-res .scr-tag { color: var(--accent-dark); }
+    .scr-card p { font-size: 0.93rem; color: rgba(249,248,244,0.88); }
+    .scr-card.is-res p { color: var(--ink); font-weight: 500; }
+
+    .decision-banner {
+      background: rgba(249,248,244,0.08); border: 1px solid rgba(249,248,244,0.28); backdrop-filter: blur(10px);
+      padding: 1.2rem 1.45rem; display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; flex-wrap: wrap;
+    }
+    .decision-banner strong { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; color: var(--accent); text-transform: uppercase; display: block; margin-bottom: 0.25rem; }
+    .decision-banner p { font-size: 0.98rem; color: #FFFFFF; max-width: 66ch; }
+
+    /* Slides 02-05 */
+    .slide { border-bottom: 1.5px solid var(--rule-strong); padding: clamp(2.6rem, 5.5vw, 4.75rem) 0; scroll-margin-top: 64px; }
+    .slide-alt { background: var(--surface-alt); }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 clamp(1.1rem, 3.5vw, 2.5rem); }
+    .slide-kicker { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding-bottom: 0.85rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--rule-strong); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; color: var(--accent-dark); }
+
+    /* Buttons */
+    .btn-primary, .btn-secondary { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.8rem 1.2rem; display: inline-flex; align-items: center; gap: 0.45rem; white-space: nowrap; transition: background 150ms ease, transform 150ms ease; }
+    .btn-primary { background: var(--accent); color: #FFFFFF; border: 1.5px solid var(--ink); }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-secondary { background: var(--surface); color: var(--ink); border: 1.5px solid var(--ink); }
+    .btn-secondary:hover { background: var(--surface-alt); }
+
+    /* Slide 2: SVG Exhibit */
+    .exhibit-box { background: var(--surface); border: 1.5px solid var(--ink); padding: 1.25rem; }
+    .exhibit-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.75rem; padding-bottom: 0.85rem; margin-bottom: 1rem; border-bottom: 1px solid var(--rule); }
+    .exhibit-head h3 { font-size: 1.1rem; }
+    .exhibit-svg-wrap { overflow-x: auto; }
+    .exhibit-source { margin-top: 0.9rem; padding-top: 0.75rem; border-top: 1px solid var(--rule); font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; color: var(--ink-soft); }
+
+    /* Slide 3: Side-by-Side + Interactive Wipe Compare */
+    .compare-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.35rem; }
+    .mode-group { display: inline-flex; border: 1.5px solid var(--ink); background: var(--surface); }
+    .mode-btn { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; padding: 0.55rem 0.9rem; border-right: 1px solid var(--ink); }
+    .mode-btn:last-child { border-right: 0; }
+    .mode-btn.active { background: var(--ink); color: var(--bg); }
+
+    .phones-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; align-items: start; }
+    .phone-card { background: var(--surface); border: 1.5px solid var(--ink); padding: 1.15rem; display: flex; flex-direction: column; gap: 0.85rem; }
+    .phone-card.is-after { border-color: var(--accent); border-width: 2px; }
+    .phone-head { display: flex; justify-content: space-between; align-items: center; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; }
+    .phone-badge { padding: 0.2rem 0.5rem; background: var(--surface-alt); border: 1px solid var(--ink); }
+    .phone-card.is-after .phone-badge { background: var(--accent); color: #FFFFFF; border-color: var(--ink); }
+    .phone-bezel { max-width: 310px; margin: 0 auto; border: 3px solid var(--ink); border-radius: 14px; overflow: hidden; background: #111315; }
+    .phone-bezel img { width: 100%; height: auto; display: block; }
+    .phone-cap { font-size: 0.86rem; color: var(--ink-mid); border-top: 1px solid var(--rule); padding-top: 0.75rem; }
+
+    /* Interactive Wipe Stage */
+    .wipe-stage { display: none; background: var(--surface); border: 1.5px solid var(--ink); padding: 1.5rem; margin-bottom: 1.5rem; text-align: center; }
+    .wipe-stage.is-active { display: block; }
+    .wipe-phone { position: relative; max-width: 340px; margin: 0 auto 1rem; border: 3px solid var(--ink); border-radius: 14px; overflow: hidden; background: #111315; aspect-ratio: 390 / 844; user-select: none; }
+    .wipe-phone img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+    .wipe-after-wrap { position: absolute; inset: 0; clip-path: inset(0 0 0 50%); }
+    .wipe-divider { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: var(--accent); z-index: 4; pointer-events: none; }
+    .wipe-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 34px; height: 34px; border-radius: 50%; background: var(--accent); border: 2px solid #FFFFFF; color: #FFFFFF; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; display: grid; place-items: center; z-index: 5; pointer-events: none; box-shadow: 0 2px 10px rgba(0,0,0,0.35); }
+    .wipe-slider { width: min(340px, 100%); accent-color: var(--accent); cursor: ew-resize; }
+    .wipe-labels { max-width: 340px; margin: 0.45rem auto 0; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; font-weight: 700; color: var(--ink-mid); text-transform: uppercase; }
+
+    .task-strip { background: var(--accent-tint); border: 1.5px solid var(--ink); border-left: 5px solid var(--accent); padding: 1.2rem 1.4rem; display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+    .task-strip .t-label { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; color: var(--accent-dark); text-transform: uppercase; display: block; margin-bottom: 0.25rem; }
+    .task-strip .t-q { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.25rem; font-weight: 700; margin-bottom: 0.35rem; }
+    .task-strip p { font-size: 0.9rem; color: var(--ink-mid); max-width: 68ch; }
+
+    /* Slide 4: Decision Matrix + Sheet + Calculator */
+    .table-wrap { overflow-x: auto; border: 1.5px solid var(--ink); background: var(--surface); margin-bottom: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 0.88rem; }
+    th { background: var(--ink); color: var(--bg); text-align: left; font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; text-transform: uppercase; padding: 0.8rem 0.95rem; }
+    td { padding: 0.82rem 0.95rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    tr:last-child td { border-bottom: 0; }
+    .blank-row td { height: 42px; background: #FFFDF8; }
+
+    .calc-details { border: 1.5px solid var(--ink); background: var(--surface); margin-top: 1.5rem; }
+    .calc-details summary { padding: 1rem 1.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; cursor: pointer; background: var(--surface-alt); list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    .calc-details summary::-webkit-scrollbar, .calc-details summary::-webkit-details-marker { display: none; }
+    .calc-body { padding: 1.25rem; border-top: 1px solid var(--rule-strong); }
+    .calc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
+    .calc-field label { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; font-weight: 700; color: var(--ink-mid); text-transform: uppercase; margin-bottom: 0.35rem; }
+    .calc-field input { width: 100%; padding: 0.65rem 0.75rem; border: 1.5px solid var(--ink); font-family: 'JetBrains Mono', monospace; font-size: 0.92rem; background: #FFFFFF; }
+    .calc-out { background: var(--accent-tint); border: 1.5px solid var(--ink); padding: 1rem 1.15rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .calc-val { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.65rem; font-weight: 800; color: var(--ink); }
+    .calc-warn { font-size: 0.8rem; color: var(--ink-soft); margin-top: 0.75rem; }
+
+    /* Slide 5: 14-Day Roadmap + Appendix */
+    .roadmap-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-bottom: 1.75rem; }
+    .gate-card { background: var(--surface); border: 1.5px solid var(--ink); padding: 1.15rem; display: flex; flex-direction: column; gap: 0.55rem; }
+    .gate-win { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; color: var(--accent-dark); }
+    .gate-card h3 { font-size: 1.05rem; }
+    .gate-card p { font-size: 0.84rem; color: var(--ink-mid); }
+    .gate-foot { margin-top: auto; padding-top: 0.6rem; border-top: 1px dashed var(--rule-strong); font-size: 0.8rem; color: var(--ink); }
+    .gate-foot b { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: var(--accent-dark); display: block; margin-bottom: 0.15rem; }
+
+    .close-box { background: var(--ink); color: var(--bg); padding: 1.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
+    .close-box h3 { color: #FFFFFF; font-size: 1.3rem; margin-bottom: 0.35rem; }
+    .close-box p { color: rgba(249,248,244,0.82); font-size: 0.92rem; max-width: 62ch; }
+
+    .appendix-block { padding-top: 1.5rem; border-top: 2px solid var(--ink); }
+    .appendix-note { font-size: 0.82rem; color: var(--ink-soft); margin-top: 0.85rem; }
+
+    /* Editorial Scroll Reveal (Progressive Enhancement + Reduced-Motion Safe) */
+    [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), transform 520ms cubic-bezier(0.22, 1, 0.36, 1); }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cinema-video { display: none !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .progress-fill { transition: none !important; }
+    }
+    @media (max-width: 900px) {
+      .scr-grid, .phones-grid, .calc-grid, .roadmap-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .deck-bar, .no-print, .cinema-video, .wipe-stage { display: none !important; }
+      .phones-grid { display: grid !important; grid-template-columns: repeat(2, 1fr) !important; }
+      .cinema-hero { background: #FFFFFF !important; color: #111315 !important; padding: 1.25rem 0 !important; }
+      .cinema-bg, .cinema-scrim { display: none !important; }
+      .cinema-hero *, .decision-banner *, .close-box * { color: #111315 !important; }
+      .scr-card, .decision-banner, .close-box { background: #FFFFFF !important; border: 1.5px solid #111315 !important; }
+      .slide { page-break-after: always; padding: 1.25rem 0; border-bottom: none; }
+      .phone-bezel { max-width: 240px; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="deck-bar">
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="deck-bar-inner">
+      <div class="deck-id">
+        <span class="deck-dot" aria-hidden="true"></span>
+        <span>JPB Landscaping</span>
+        <span class="ver-pill">★ V3 CINEMA</span>
+      </div>
+      <nav class="slide-nav" aria-label="Briefing sections">
+        <a href="#s1">01 Decision</a>
+        <a href="#s2">02 Exhibit</a>
+        <a href="#s3">03 Before / After</a>
+        <a href="#s4">04 Options</a>
+        <a href="#s5">05 14-Day Gates</a>
+        <a href="#appendix">Appendix</a>
+      </nav>
+      <div class="bar-actions">
+        <a class="ver-link" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/presentations/jpb-landscaping/">v1</a>
+        <a class="ver-link" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/presentations/v2/jpb-landscaping/">v2</a>
+        <button type="button" class="pdf-btn" onclick="window.print()">Save / Print PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SLIDE 01: CINEMA HERO + PYRAMID SCR OPENING -->
+    <section id="s1" class="cinema-hero">
+      <div class="cinema-bg" aria-hidden="true">
+        <img class="cinema-poster" src="../assets/jpb-poster.jpg" alt="" />
+        <video class="cinema-video" id="heroVideo" poster="../assets/jpb-poster.jpg" muted loop playsinline autoplay preload="auto">
+          <source src="../assets/jpb-hero.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="cinema-scrim" aria-hidden="true"></div>
+      <div class="cinema-inner">
+        <div class="cinema-kicker">
+          <span>01 / EXECUTIVE DECISION BRIEF · Hardscape & Grounds · Mechanicsburg, PA</span>
+          <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+            <span>AMBIENT CINEMA · ARCHITECTURAL HARDSCAPE</span>
+            <button type="button" class="motion-toggle no-print" id="motionToggle" aria-pressed="false">Pause Motion</button>
+          </div>
+        </div>
+        <h1 class="action-h1">Put “Request a site visit” beside the phone before the first scroll.</h1>
+        <div class="scr-grid">
+          <article class="scr-card" data-reveal>
+            <span class="scr-tag">01 · Situation (Baseline)</span>
+            <p>JPB Landscaping already has HTTPS, clean LandscapingBusiness markup, and an embedded Jobber quote form on /contact.</p>
+          </article>
+          <article class="scr-card" data-reveal style="transition-delay:90ms;">
+            <span class="scr-tag">02 · Complication (Observed)</span>
+            <p>On a 390×844 phone screen, a 953px stacked header and hero push the first service button below the fold (917px). Opening the menu reveals the phone at 523px, while leaving the menu closed puts the first in-page quote button at 14,370px and footer phone at 14,430px.</p>
+          </article>
+          <article class="scr-card is-res" data-reveal style="transition-delay:180ms;">
+            <span class="scr-tag">03 · Resolution (Bounded First Move)</span>
+            <p>Review a bounded header-and-hero adjustment that keeps your existing Jobber workflow intact while placing tap-to-call (98px) and 'Request a site visit' (475px) inside the first screen — and unchecks marketing opt-in by default.</p>
+          </article>
+        </div>
+        <div class="decision-banner" data-reveal style="transition-delay:240ms;">
+          <div>
+            <strong>Decision On The Screen Today</strong>
+            <p>Judge whether moving tap-to-call and 'Request a site visit' into the first mobile screen (while keeping Jobber) is worth a bounded prototype.</p>
+          </div>
+          <a class="btn-primary no-print" href="#s2">Inspect Exhibit 01 &darr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 02: ONE ZOOM-READABLE INLINE SVG EXHIBIT -->
+    <section id="s2" class="slide slide-alt">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>02 / PRIMARY EVIDENCE EXHIBIT</span>
+          <span>LIVE SITE: https://jpblandscaping.com/</span>
+        </div>
+        <h2 class="action-h2" data-reveal>Exhibit 01 · First-screen vertical ruler (0–844px) + off-scale closed-menu & Jobber depths.</h2>
+        <div class="exhibit-box" data-reveal>
+          <div class="exhibit-head">
+            <h3>Directly Measured Mobile Check (Zero Modeled Traffic or Call Claims)</h3>
+            <span class="mono" style="font-size:0.65rem;color:var(--ink-soft);">PRINT &amp; ZOOM SAFE SVG</span>
+          </div>
+          <div class="exhibit-svg-wrap">
+            
+<svg viewBox="0 0 920 320" width="100%" role="img" aria-label="JPB Landscaping first-screen 0 to 844px vertical ruler comparing concept controls to live menu-open and closed-menu depths" xmlns="http://www.w3.org/2000/svg" style="display:block;font-family:'IBM Plex Sans',sans-serif;">
+  <rect width="920" height="320" fill="#FFFFFF"/>
+  <text x="24" y="28" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700" fill="#6C7178" letter-spacing="1">FIRST-SCREEN DEPTH RULER (0 TO 844 CSS PX · 390×844 VIEWPORT)</text>
+
+  <!-- Horizontal 0..844 ruler: x=24 to x=868 (1px = 1 CSS px!) -->
+  <line x1="24" y1="62" x2="868" y2="62" stroke="#111315" stroke-width="1.5"/>
+  <text x="24" y="52" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#6C7178">0 px (TOP)</text>
+  <text x="224" y="52" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#6C7178">200 px</text>
+  <text x="424" y="52" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#6C7178">400 px</text>
+  <text x="624" y="52" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#6C7178">600 px</text>
+  <text x="794" y="52" font-family="JetBrains Mono,monospace" font-size="9.5" font-weight="700" fill="#111315">844 px (FOLD)</text>
+  <line x1="868" y1="56" x2="868" y2="210" stroke="#111315" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Lane 1: Private Concept -->
+  <text x="24" y="92" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="700" fill="#8C3D1C">PRIVATE CONCEPT (MEASURED POSITIONS)</text>
+  <rect x="24" y="102" width="844" height="32" fill="#FAF1EC" stroke="#B4532A" stroke-width="1.5"/>
+  <!-- 98px -> x=122 -->
+  <circle cx="122" cy="118" r="6" fill="#B4532A"/>
+  <text x="134" y="122" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#111315">98 px · TAP-TO-CALL</text>
+  <!-- 475px -> x=499 -->
+  <circle cx="499" cy="118" r="6" fill="#111315"/>
+  <text x="511" y="122" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#111315">475 px · REQUEST A SITE VISIT</text>
+
+  <!-- Lane 2: Live Site (Menu Open) -->
+  <text x="24" y="162" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="700" fill="#43474D">LIVE SITE (JPBLANDSCAPING.COM · WITH HAMBURGER MENU OPEN)</text>
+  <rect x="24" y="172" width="844" height="32" fill="#F1EFE8" stroke="#111315" stroke-width="1"/>
+  <!-- 523px -> x=547 -->
+  <circle cx="547" cy="188" r="6" fill="#43474D"/>
+  <text x="559" y="192" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#111315">523 px · PHONE (ONLY AFTER OPENING MENU)</text>
+
+  <!-- Off-scale callouts: Closed menu + Jobber -->
+  <rect x="24" y="224" width="415" height="72" fill="#F9F8F4" stroke="#111315" stroke-width="1.5"/>
+  <text x="36" y="244" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#8C3D1C">OFF-SCALE · CLOSED-MENU HOMEPAGE (16,466 PX TOTAL)</text>
+  <text x="36" y="264" font-size="12.5" font-weight="700" fill="#111315">Quote button: 14,370 px · Footer phone: 14,430 px</text>
+  <text x="36" y="282" font-size="11" fill="#43474D">~17.1 screens down if visitor scrolls without opening menu (1st service CTA: 917 px).</text>
+
+  <rect x="453" y="224" width="415" height="72" fill="#F9F8F4" stroke="#111315" stroke-width="1.5"/>
+  <text x="465" y="244" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="#111315">SEPARATE CHECK · JOBBER QUOTE FORM DEPTH</text>
+  <text x="465" y="264" font-size="12.5" font-weight="700" fill="#111315">JPB /contact: 2,713 px vs. Mitchell's /request: 613 px</text>
+  <text x="465" y="282" font-size="11" fill="#43474D">Both shops use Jobber; JPB also pre-ticks marketing email opt-in by default.</text>
+</svg>
+
+          </div>
+          <div class="exhibit-source">Source: Public 390×844 mobile inspection of jpblandscaping.com (/ and /contact) and private staging concept, Nov 27, 2026.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 03: REAL 390x844 BEFORE VS AFTER + INTERACTIVE WIPE COMPARE -->
+    <section id="s3" class="slide">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>03 / REAL 390×844 BEFORE VS. PRIVATE PREVIEW</span>
+          <span>SIDE-BY-SIDE &amp; INTERACTIVE WIPE SLIDER</span>
+        </div>
+        <div class="compare-head">
+          <h2 class="action-h2" style="margin-bottom:0;">One customer task — compare live vs. preview.</h2>
+          <div class="mode-group no-print" role="group" aria-label="Choose comparison view">
+            <button type="button" class="mode-btn active" data-mode="split">Side-by-Side</button>
+            <button type="button" class="mode-btn" data-mode="wipe">Interactive Wipe</button>
+          </div>
+        </div>
+
+        <div class="phones-grid" id="splitView" data-reveal>
+          <figure class="phone-card">
+            <div class="phone-head">
+              <span>Live Site Today</span>
+              <span class="phone-badge">390 × 844 CAPTURE</span>
+            </div>
+            <div class="phone-bezel">
+              <img src="../../v2/assets/jpb-live-390.png" alt="Live 390 by 844 mobile screenshot of JPB Landscaping" loading="lazy" />
+            </div>
+            <figcaption class="phone-cap">LIVE TODAY · 390×844 CAPTURE (NOV 27, 2026) — Stacked credential bar + hero fill entire first screen; phone sits inside menu (523px) or footer (14,430px).</figcaption>
+          </figure>
+          <figure class="phone-card is-after">
+            <div class="phone-head">
+              <span>Private Concept Preview</span>
+              <span class="phone-badge">PRIVATE PREVIEW</span>
+            </div>
+            <div class="phone-bezel">
+              <img src="../../v2/assets/jpb-demo-390.png" alt="Private 390 by 844 concept redesign preview for JPB Landscaping" loading="lazy" />
+            </div>
+            <figcaption class="phone-cap">PRIVATE PREVIEW · 390×844 CAPTURE — Tap-to-call at 98px + 'Request a site visit' CTA at 475px + Project Scope Directory visible above the fold.</figcaption>
+          </figure>
+        </div>
+
+        <div class="wipe-stage no-print" id="wipeView">
+          <div class="wipe-phone">
+            <img src="../../v2/assets/jpb-live-390.png" alt="Live site capture" />
+            <div class="wipe-after-wrap" id="wipeAfter">
+              <img src="../../v2/assets/jpb-demo-390.png" alt="Private concept preview capture" />
+            </div>
+            <div class="wipe-divider" id="wipeDiv"></div>
+            <div class="wipe-handle" id="wipeHandle">&harr;</div>
+          </div>
+          <input type="range" min="0" max="100" value="50" class="wipe-slider" id="wipeSlider" aria-label="Drag to wipe between live site and private preview" />
+          <div class="wipe-labels">
+            <span>&larr; Live Site Today</span>
+            <span>Private Preview &rarr;</span>
+          </div>
+        </div>
+
+        <div class="task-strip" data-reveal>
+          <div>
+            <span class="t-label">Live Zoom Customer Task &amp; Pass Condition</span>
+            <div class="t-q">“With the menu closed, where would you request a site visit?”</div>
+            <p>Pass condition: Both tap-to-call and site-visit buttons are visible inside the 844px first screen with the menu closed, the CTA routes to JPB's chosen Jobber/contact form, and a visitor can submit with optional marketing email consent left unchecked.</p>
+          </div>
+          <a class="btn-primary no-print" href="https://limitless-lime-goshawk-85.hostingersite.com/sites/landscaping-jpb-concept/" target="_blank" rel="noopener noreferrer">Open Interactive Preview ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 04: ZOOM DECISION MATRIX + 1-ROW SHEET + OPTIONAL CALCULATOR -->
+    <section id="s4" class="slide slide-alt">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>04 / OWNER CHOICE &amp; OPTIONAL FOLLOW-UP AID</span>
+          <span>EXPLICIT SCOPE BOUNDARY</span>
+        </div>
+        <h2 class="action-h2" data-reveal>Three clear paths on Zoom — you choose what a “yes” authorizes.</h2>
+        <div class="table-wrap" data-reveal>
+          <table>
+            <thead>
+              <tr>
+                <th>Decision On Zoom</th>
+                <th>Best Fit</th>
+                <th>What The Owner Is Agreeing To</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Option A · Keep current setup</strong></td>
+                <td>The current mobile route works for your shop, or the observation fails to reproduce.</td>
+                <td>Close the discussion cleanly.</td>
+              </tr>
+              <tr>
+                <td><strong>Option B · Scope the contact-path fix</strong></td>
+                <td>You confirm the mobile task matters and want one bounded front-door improvement.</td>
+                <td>Pick 1 page, 1 contact route, and 1 acceptance test for a written scope.</td>
+              </tr>
+              <tr>
+                <td><strong>Option C · Scope fix + desk follow-up trial</strong></td>
+                <td>You also want a clearer way for the office to track open estimates.</td>
+                <td>Add the 1-page blank follow-up sheet below and name one desk lead to try it.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="exhibit-box" style="margin-bottom:1.25rem;" data-reveal>
+          <div class="exhibit-head">
+            <h3>OPTIONAL DESK SHEET (IF QUOTE TRACKING IS A PRIORITY)</h3>
+            <span class="mono" style="font-size:0.65rem;color:var(--accent-dark);">1 ROW PER OPEN QUOTE · NO SOFTWARE</span>
+          </div>
+          <p style="font-size:0.9rem;color:var(--ink-mid);margin-bottom:0.85rem;">If Jobber already covers owner assignment and callback due dates for every open quote, skip this sheet. Otherwise, review the 1-row desk backup below.</p>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Quote Ref</th>
+                  <th>Named Owner</th>
+                  <th>Next Action</th>
+                  <th>Callback Due Date</th>
+                  <th>Disposition</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="blank-row">
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <details class="calc-details" data-reveal>
+          <summary>
+            <span>Optional · Estimate Scenario Calculator (Illustrative · Your Numbers Only)</span>
+            <span class="no-print">Expand / Collapse +</span>
+          </summary>
+          <div class="calc-body">
+            <p style="font-size:0.86rem;color:var(--ink-mid);">
+              <strong>Illustrative · your numbers.</strong> Enter your own shop estimates below. Starts blank; calculates locally in your browser with zero storage or transmission.
+            </p>
+            <div class="calc-grid">
+              <div class="calc-field">
+                <label for="openEst">Open Estimates (Your Period)</label>
+                <input id="openEst" type="number" min="0" step="1" placeholder="e.g. 20" inputmode="numeric" />
+              </div>
+              <div class="calc-field">
+                <label for="hypWins">Hypothetical Wins (&le; Open)</label>
+                <input id="hypWins" type="number" min="0" step="1" placeholder="e.g. 2" inputmode="numeric" />
+              </div>
+              <div class="calc-field">
+                <label for="avgVal">Your Avg Job Value ($)</label>
+                <input id="avgVal" type="number" min="0" step="any" placeholder="e.g. 2500" inputmode="decimal" />
+              </div>
+            </div>
+            <div class="calc-out">
+              <div>
+                <span class="mono" style="font-size:0.65rem;color:var(--accent-dark);display:block;">ILLUSTRATIVE SCENARIO GROSS BOOKED VALUE (HYPOTHETICAL WINS &times; AVG JOB VALUE)</span>
+                <div class="calc-val" id="calcResult">Enter valid numbers above</div>
+              </div>
+              <button type="button" class="btn-secondary no-print" id="calcClear">Clear Inputs</button>
+            </div>
+            <p class="calc-warn">
+              <strong>Strict boundary:</strong> This calculation reflects only the hypothetical wins you entered. Incremental wins attributable to follow-up, profit margins, ROI, and any service fees remain unknown.
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- SLIDE 05: CONDITIONAL 14-DAY ROADMAP + APPENDIX -->
+    <section id="s5" class="slide">
+      <div class="wrap">
+        <div class="slide-kicker">
+          <span>05 / CONDITIONAL 14-DAY REVIEW SEQUENCE (AFTER WRITTEN SCOPE)</span>
+          <span>DAY 14 IS A REVIEW GATE — NO LAUNCH COMMITMENT</span>
+        </div>
+        <h2 class="action-h2" data-reveal>Four bounded gates before any live site change is ever authorized.</h2>
+        <div class="roadmap-grid">
+          <article class="gate-card" data-reveal>
+            <span class="gate-win">DAYS 1–2</span>
+            <h3>Baseline &amp; Scope Lock</h3>
+            <p>Owner selects 1 service, contact destination, and office reviewer. Jason and reviewer reproduce the live baseline together.</p>
+            <div class="gate-foot"><b>GATE 01</b>Agree on page, device state, and pass condition. Stop or rescope if the finding fails to reproduce.</div>
+          </article>
+          <article class="gate-card" data-reveal style="transition-delay:70ms;">
+            <span class="gate-win">DAYS 3–5</span>
+            <h3>Private Prototype</h3>
+            <p>Jason builds the agreed contact-path change in a separate private preview URL — zero changes to your live domain.</p>
+            <div class="gate-foot"><b>GATE 02</b>Owner confirms exact wording, hours, phone destination, and any service descriptions.</div>
+          </article>
+          <article class="gate-card" data-reveal style="transition-delay:140ms;">
+            <span class="gate-win">DAYS 6–10</span>
+            <h3>Handset Verification</h3>
+            <p>Test prototype at 390×844 and on the agreed handset. Desk lead tries the 1-page sheet only if Option C was chosen.</p>
+            <div class="gate-foot"><b>GATE 03</b>Log pass/fail and discrepancies using inert test controls and fictional reference IDs.</div>
+          </article>
+          <article class="gate-card" data-reveal style="transition-delay:210ms;">
+            <span class="gate-win">DAYS 11–14</span>
+            <h3>Before / After Gate</h3>
+            <p>Owner tests the exact same customer task before and after, plus reviews any unresolved items.</p>
+            <div class="gate-foot"><b>GATE 04</b>Accept, request revision, or stop. Any production work requires separate written authorization and terms.</div>
+          </article>
+        </div>
+
+        <div class="close-box" data-reveal>
+          <div>
+            <h3>Next Question On Our Call</h3>
+            <p>“Which option fits your shop? If you want a written scope, which page should we focus on, who owns incoming requests, and who should review the prototype?”</p>
+            <p style="margin-top:0.55rem;font-size:0.82rem;color:rgba(249,248,244,0.65);">Prepared by Jason C. Tierney · GetNewCustomers.com · jason@ugcjay.com</p>
+          </div>
+          <a class="btn-primary no-print" href="mailto:jason@ugcjay.com?subject=JPB%20Landscaping%20%E2%80%94%20V3%20Cinema%20Brief%20Response">Email Jason Your Chosen Path</a>
+        </div>
+
+        <div id="appendix" class="appendix-block">
+          <div class="slide-kicker" style="margin-bottom:1.1rem;">
+            <span>APPENDIX / LOCAL PEER CONTEXT &amp; AUDIT BOUNDARIES</span>
+            <span>SELECTIVE DESIGN EXAMPLES — NOT PROOF OF CONVERSION</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Local Shop</th>
+                  <th>Structural / Width Check</th>
+                  <th>First Mobile Screen Observation</th>
+                  <th>Technical / Form Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>JPB Landscaping (Live)</td><td>Menu (523px) / Footer (14,430px)</td><td>Closed-menu quote at 14,370px; 1st service CTA 917px</td><td>16,466px mobile height (19.5 screens); Jobber at 2,713px</td></tr>
+<tr><td>New Outlook (Harrisburg)</td><td>Top bar</td><td>Get a Quote at 535px</td><td>8,042px height; no LocalBusiness schema</td></tr>
+<tr><td>J & T (Mechanicsburg)</td><td>Icon in screen 1</td><td>Free Estimate at 598px</td><td>8,333px height; no LocalBusiness schema</td></tr>
+<tr><td>Mitchell's (Mechanicsburg)</td><td>Not on homepage</td><td>Category buttons at 507px</td><td>5,372px height; Jobber form at 613px on /request</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="appendix-note"><strong>What we did not check (honest boundary):</strong> Read-only public inspection on Nov 27, 2026 (no form submitted). Ad spend, Google Business Profile backend, actual call volume, and close rates were not checked.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      // 1. Scroll reading progress bar
+      const fill = document.getElementById('progressFill');
+      function syncProgress() {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
+        if (fill) fill.style.width = pct.toFixed(1) + '%';
+      }
+      window.addEventListener('scroll', syncProgress, { passive: true });
+      syncProgress();
+
+      // 2. Motion pause toggle for ambient cinema video
+      const vid = document.getElementById('heroVideo');
+      const mBtn = document.getElementById('motionToggle');
+      if (vid && mBtn) {
+        mBtn.addEventListener('click', () => {
+          if (vid.paused) {
+            vid.play().catch(() => {});
+            mBtn.textContent = 'Pause Motion';
+            mBtn.setAttribute('aria-pressed', 'false');
+          } else {
+            vid.pause();
+            mBtn.textContent = 'Play Motion';
+            mBtn.setAttribute('aria-pressed', 'true');
+          }
+        });
+      }
+
+      // 3. Scroll-reveal observer (reduced-motion safe)
+      const reveals = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.08 });
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      // 4. Side-by-side vs Interactive Wipe compare toggle
+      const splitEl = document.getElementById('splitView');
+      const wipeEl = document.getElementById('wipeView');
+      document.querySelectorAll('.mode-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const isWipe = btn.dataset.mode === 'wipe';
+          document.querySelectorAll('.mode-btn').forEach((b) => b.classList.toggle('active', b === btn));
+          if (splitEl) splitEl.style.display = isWipe ? 'none' : 'grid';
+          if (wipeEl) wipeEl.classList.toggle('is-active', isWipe);
+        });
+      });
+
+      const slider = document.getElementById('wipeSlider');
+      const afterWrap = document.getElementById('wipeAfter');
+      const divLine = document.getElementById('wipeDiv');
+      const handle = document.getElementById('wipeHandle');
+      if (slider && afterWrap && divLine && handle) {
+        const syncWipe = () => {
+          const v = Number(slider.value);
+          afterWrap.style.clipPath = `inset(0 0 0 ${v}%)`;
+          divLine.style.left = v + '%';
+          handle.style.left = v + '%';
+        };
+        slider.addEventListener('input', syncWipe);
+        syncWipe();
+      }
+
+      // 5. Hardened Owner-Input Scenario Calculator
+      const openEl = document.getElementById('openEst');
+      const winsEl = document.getElementById('hypWins');
+      const valEl = document.getElementById('avgVal');
+      const outEl = document.getElementById('calcResult');
+      const clrEl = document.getElementById('calcClear');
+
+      function updateCalc() {
+        const oStr = openEl.value.trim();
+        const wStr = winsEl.value.trim();
+        const vStr = valEl.value.trim();
+        if (oStr === '' || wStr === '' || vStr === '') {
+          outEl.textContent = 'Enter valid numbers above';
+          return;
+        }
+        const o = Number(oStr), w = Number(wStr), v = Number(vStr);
+        const valid = Number.isSafeInteger(o) && o >= 0 && Number.isSafeInteger(w) && w >= 0 && w <= o && Number.isFinite(v) && v >= 0;
+        const gross = valid ? w * v : NaN;
+        if (!valid || !Number.isFinite(gross)) {
+          outEl.textContent = 'Check inputs (safe whole counts, wins <= open, finite value >= 0)';
+          return;
+        }
+        outEl.textContent = '$' + gross.toLocaleString('en-US', { maximumFractionDigits: 2 }) + ' (illustrative gross)';
+      }
+
+      function clearAll() {
+        openEl.value = ''; winsEl.value = ''; valEl.value = '';
+        updateCalc();
+      }
+
+      [openEl, winsEl, valEl].forEach((el) => el.addEventListener('input', updateCalc));
+      clrEl.addEventListener('click', clearAll);
+      window.addEventListener('pagehide', clearAll);
+    })();
+  </script>
+</body>
+</html>
