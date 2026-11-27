@@ -182,7 +182,7 @@
         <div class="scr-grid">
           <article class="scr-card">
             <span class="scr-tag">01 · Situation (Baseline)</span>
-            <p>Mike Leonard's live homepage publishes LocalBusiness schema and serves Hershey, PA with a clear emergency-call instruction on desktop.</p>
+            <p>Mike Leonard's live homepage publishes LocalBusiness schema and serves Hershey, PA (with an emergency-call instruction on its callback page).</p>
           </article>
           <article class="scr-card">
             <span class="scr-tag">02 · Complication (Observed)</span>
@@ -273,7 +273,7 @@
             <div class="phone-bezel">
               <img src="../assets/mike-live-390.png" alt="Live 390 by 844 mobile screenshot of Mike Leonard's Plumbing & Drain Cleaning" loading="lazy" />
             </div>
-            <figcaption class="phone-cap">LIVE TODAY · 390×844 CAPTURE (NOV 27, 2026) — Right-edge hero copy clipped off-screen; cookie panel covers lower third with no readable phone/CTA.</figcaption>
+            <figcaption class="phone-cap">LIVE TODAY · 390×844 CAPTURE (NOV 27, 2026) — Right-edge hero copy clipped off-screen; cookie panel covers the lower portion with no readable phone/CTA.</figcaption>
           </figure>
           <figure class="phone-card is-after">
             <div class="phone-head">
@@ -283,7 +283,7 @@
             <div class="phone-bezel">
               <img src="../assets/mike-demo-390.png" alt="Private 390 by 844 concept redesign preview for Mike Leonard's Plumbing & Drain Cleaning" loading="lazy" />
             </div>
-            <figcaption class="phone-cap">PRIVATE PREVIEW · 390×844 CAPTURE — Clean 390px fit, prominent (717) 533-4499 header, unclipped headline, and clear request button.</figcaption>
+            <figcaption class="phone-cap">PRIVATE PREVIEW · 390×844 CAPTURE — Prominent (717) 533-4499 header, unclipped headline, and clear request-form link.</figcaption>
           </figure>
         </div>
         <div class="task-strip">
@@ -318,7 +318,7 @@
               <tr>
                 <td><strong>Option A · Keep current setup</strong></td>
                 <td>The current mobile route works for your shop, or the observation fails to reproduce.</td>
-                <td>Close the discussion cleanly. Keep this briefing and audit at no charge.</td>
+                <td>Close the discussion cleanly.</td>
               </tr>
               <tr>
                 <td><strong>Option B · Scope the contact-path fix</strong></td>
@@ -353,11 +353,11 @@
               </thead>
               <tbody>
                 <tr class="blank-row">
-                  <td>[ e.g. Q-104 ]</td>
-                  <td>[ Office / Lead ]</td>
-                  <td>[ Call / Text ]</td>
-                  <td>[ MM / DD ]</td>
-                  <td>[ Open / Won / Closed ]</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
                 </tr>
               </tbody>
             </table>
@@ -385,7 +385,7 @@
               </div>
               <div class="calc-field">
                 <label for="avgVal">Your Avg Job Value ($)</label>
-                <input id="avgVal" type="number" min="0" step="1" placeholder="e.g. 2500" inputmode="numeric" />
+                <input id="avgVal" type="number" min="0" step="any" placeholder="e.g. 2500" inputmode="decimal" />
               </div>
             </div>
             <div class="calc-out">
@@ -494,23 +494,23 @@
           return;
         }
         const o = Number(oStr), w = Number(wStr), v = Number(vStr);
-        const valid = Number.isInteger(o) && o >= 0 && Number.isInteger(w) && w >= 0 && w <= o && Number.isFinite(v) && v >= 0;
-        if (!valid) {
-          outEl.textContent = 'Check inputs (whole counts, wins <= open, value >= 0)';
+        const valid = Number.isSafeInteger(o) && o >= 0 && Number.isSafeInteger(w) && w >= 0 && w <= o && Number.isFinite(v) && v >= 0;
+        const gross = valid ? w * v : NaN;
+        if (!valid || !Number.isFinite(gross)) {
+          outEl.textContent = 'Check inputs (safe whole counts, wins <= open, finite value >= 0)';
           return;
         }
-        const gross = w * v;
         outEl.textContent = '$' + gross.toLocaleString('en-US', { maximumFractionDigits: 2 }) + ' (illustrative gross)';
       }
 
-      [openEl, winsEl, valEl].forEach((el) => el.addEventListener('input', updateCalc));
-      clrEl.addEventListener('click', () => {
+      function clearAll() {
         openEl.value = ''; winsEl.value = ''; valEl.value = '';
         updateCalc();
-      });
-      window.addEventListener('pagehide', () => {
-        openEl.value = ''; winsEl.value = ''; valEl.value = '';
-      });
+      }
+
+      [openEl, winsEl, valEl].forEach((el) => el.addEventListener('input', updateCalc));
+      clrEl.addEventListener('click', clearAll);
+      window.addEventListener('pagehide', clearAll);
     })();
   </script>
 </body>
