@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>The Evolution of Taste — V1 to V4 Executive Presentation Portfolio | GetNewCustomers.com</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230A0B0E'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23F7F5F0' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23C98A1A'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --obsidian: #0A0B0E;
+      --obsidian-2: #12151B;
+      --bg: #F7F5F0;
+      --surface: #FFFFFF;
+      --ink: #111315;
+      --ink-mid: #474C52;
+      --ink-soft: #70767E;
+      --gold: #C98A1A;
+      --gold-light: #F5E6CC;
+      --rule: rgba(17,19,21,0.14);
+      --rule-dark: rgba(247,245,240,0.16);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--obsidian); color: var(--ink); font-family: 'IBM Plex Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    body { background: var(--bg); color: var(--ink); line-height: 1.6; overflow-x: hidden; }
+    h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-variation-settings: "opsz" 144, "SOFT" 0; font-weight: 400; letter-spacing: -0.025em; line-height: 1.06; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    .mono { font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.07em; }
+
+    /* Sticky Top Bar */
+    .topbar { position: sticky; top: 0; z-index: 40; background: rgba(10,11,14,0.92); color: #F7F5F0; border-bottom: 1px solid var(--rule-dark); backdrop-filter: blur(12px); }
+    .topbar-inner { max-width: 1220px; margin: 0 auto; padding: 0.72rem clamp(1rem, 3vw, 2.25rem); display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 0.6rem; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; }
+    .brand-dot { width: 9px; height: 9px; background: var(--gold); }
+    .nav-links { display: flex; gap: 1.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; text-transform: uppercase; color: rgba(247,245,240,0.72); }
+    .nav-links a:hover { color: #FFFFFF; }
+
+    /* Opening Cinema Hero */
+    .hero { position: relative; min-height: min(86vh, 800px); display: flex; align-items: flex-end; background: var(--obsidian); color: #FFFFFF; overflow: hidden; border-bottom: 2px solid var(--ink); }
+    .hero-bg { position: absolute; inset: 0; z-index: 0; }
+    .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.72; }
+    .hero-scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(10,11,14,0.9) 0%, rgba(10,11,14,0.58) 55%, rgba(10,11,14,0.22) 100%), linear-gradient(180deg, rgba(10,11,14,0.3) 0%, rgba(10,11,14,0.94) 100%); }
+    .hero-inner { position: relative; z-index: 2; width: 100%; max-width: 1200px; margin: 0 auto; padding: clamp(3.5rem, 7vw, 6rem) clamp(1.2rem, 3.5vw, 2.5rem) clamp(2.8rem, 5vw, 4.2rem); }
+    .eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 0.1em; display: inline-flex; align-items: center; gap: 0.6rem; margin-bottom: 1.2rem; }
+    .eyebrow::before { content: ""; width: 26px; height: 2px; background: var(--gold); }
+    .hero h1 { font-size: clamp(2.6rem, 5.6vw, 4.85rem); max-width: 17ch; margin-bottom: 1.25rem; }
+    .hero h1 em { font-style: italic; color: var(--gold-light); }
+    .hero-lede { font-size: clamp(1rem, 1.4vw, 1.18rem); color: rgba(247,245,240,0.84); max-width: 58ch; margin-bottom: 2rem; }
+    .metrics-bar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; border-top: 1px solid var(--rule-dark); padding-top: 1.4rem; margin-top: 2rem; }
+    .metric span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: rgba(247,245,240,0.62); text-transform: uppercase; margin-bottom: 0.2rem; }
+    .metric strong { font-family: 'Fraunces', serif; font-size: 1.65rem; font-weight: 400; color: #FFFFFF; }
+
+    /* Sections */
+    .sec { padding: clamp(3.2rem, 6vw, 5.5rem) 0; border-bottom: 1.5px solid var(--rule); }
+    .sec-dark { background: var(--obsidian); color: #F7F5F0; border-bottom-color: var(--rule-dark); }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 clamp(1.1rem, 3.5vw, 2.5rem); }
+    .kicker { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; padding-bottom: 0.85rem; margin-bottom: 2rem; border-bottom: 1px solid var(--rule); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; color: #9E6A0E; text-transform: uppercase; }
+    .sec-dark .kicker { border-color: var(--rule-dark); color: var(--gold); }
+    .sec-h2 { font-size: clamp(2rem, 3.8vw, 3.1rem); margin-bottom: 1.1rem; max-width: 24ch; }
+    .sec-sub { font-size: 1.02rem; color: var(--ink-mid); max-width: 64ch; margin-bottom: 2.25rem; }
+    .sec-dark .sec-sub { color: rgba(247,245,240,0.78); }
+
+    /* Client Filter Tabs */
+    .client-tabs { display: inline-flex; border: 1.5px solid var(--ink); background: var(--surface); margin-bottom: 2rem; flex-wrap: wrap; }
+    .c-tab { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; padding: 0.72rem 1.15rem; border-right: 1px solid var(--ink); color: var(--ink-mid); }
+    .c-tab:last-child { border-right: 0; }
+    .c-tab.active { background: var(--obsidian); color: #FFFFFF; }
+
+    /* 4-Stage Evolution Timeline Grid */
+    .evo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+    .evo-card { background: var(--surface); border: 1.5px solid var(--ink); display: flex; flex-direction: column; overflow: hidden; }
+    .evo-card.is-latest { border-color: var(--gold); border-width: 2px; box-shadow: 0 18px 44px rgba(10,11,14,0.12); }
+    .evo-top { padding: 1.15rem 1.35rem; border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; background: #FAF9F5; }
+    .evo-card.is-latest .evo-top { background: var(--obsidian); color: #FFFFFF; border-bottom-color: var(--rule-dark); }
+    .evo-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; }
+    .evo-badge { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; padding: 0.22rem 0.55rem; border: 1px solid currentColor; text-transform: uppercase; }
+    .evo-card.is-latest .evo-badge { background: var(--gold); border-color: var(--gold); color: #FFFFFF; }
+
+    .evo-body { padding: 1.4rem; display: flex; flex-direction: column; gap: 0.9rem; flex: 1; }
+    .evo-body h3 { font-size: 1.55rem; }
+    .evo-body p { font-size: 0.93rem; color: var(--ink-mid); }
+    .quote-note { border-left: 3px solid var(--gold); padding: 0.6rem 0.9rem; background: #FBF6EC; font-size: 0.86rem; color: var(--ink); font-style: italic; }
+    .evo-list { list-style: none; display: grid; gap: 0.4rem; font-size: 0.86rem; color: var(--ink-mid); }
+    .evo-list li::before { content: "→ "; color: var(--gold); font-weight: 700; }
+    .evo-foot { margin-top: auto; padding-top: 1rem; border-top: 1px dashed var(--rule); display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+    .evo-time { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: var(--ink-soft); }
+
+    .btn-open { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; padding: 0.72rem 1.15rem; background: var(--obsidian); color: #FFFFFF; display: inline-flex; align-items: center; gap: 0.4rem; }
+    .btn-open:hover { background: var(--gold); }
+    .evo-card.is-latest .btn-open { background: var(--gold); color: #FFFFFF; }
+    .evo-card.is-latest .btn-open:hover { background: #9E6A0E; }
+
+    /* Story / Orchestration Architecture */
+    .story-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+    .story-card { background: var(--obsidian-2); border: 1px solid var(--rule-dark); padding: 1.5rem; display: flex; flex-direction: column; gap: 0.65rem; }
+    .story-card span { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; color: var(--gold); font-weight: 700; text-transform: uppercase; }
+    .story-card h3 { font-size: 1.4rem; color: #FFFFFF; }
+    .story-card p { font-size: 0.92rem; color: rgba(247,245,240,0.78); }
+
+    /* Footer */
+    footer { background: var(--obsidian); color: rgba(247,245,240,0.68); padding: 2.5rem 0; font-size: 0.86rem; }
+    .foot-inner { max-width: 1200px; margin: 0 auto; padding: 0 clamp(1.1rem, 3.5vw, 2.5rem); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+
+    @media (max-width: 900px) {
+      .metrics-bar, .evo-grid, .story-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-video { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>GETNEWCUSTOMERS.COM // EVOLUTION PORTFOLIO</span>
+      </div>
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="#evolution">01 The 4 Versions</a>
+        <a href="#story">02 Human + AI Orchestration</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <video class="hero-video" poster="v3/assets/jpb-poster.jpg" muted loop playsinline autoplay preload="auto">
+          <source src="v4/assets/jpb-v4.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="eyebrow">LIVE CASE STUDY · NOVEMBER 27, 2026 · CENTRAL PA</div>
+        <h1>From a $1,000 brochure to a <em>$100,000 cinema brief</em> — in one afternoon.</h1>
+        <p class="hero-lede">
+          Every version below stays live — nothing overwritten. Watch how relentless human taste, adversarial AI review, and real Higgsfield Kling 3.0 Pro cinema transformed three local contractor presentations across four live iterations.
+        </p>
+        <div style="display:flex;gap:0.85rem;flex-wrap:wrap;">
+          <a class="btn-open" style="background:var(--gold);" href="#evolution">Inspect V1 &rarr; V4 Live &darr;</a>
+          <a class="btn-open" style="border:1px solid rgba(247,245,240,0.35);background:rgba(10,11,14,0.55);" href="#story">Read The Method</a>
+        </div>
+        <div class="metrics-bar">
+          <div class="metric"><span>Live Iterations</span><strong>4 Versions × 3 Shops</strong></div>
+          <div class="metric"><span>Cinema Engine</span><strong>Higgsfield Kling 3.0 Pro</strong></div>
+          <div class="metric"><span>Adversarial QA</span><strong>Antigravity + Codex</strong></div>
+          <div class="metric"><span>Total Build Window</span><strong>~65 Minutes Live</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="evolution" class="sec">
+      <div class="wrap">
+        <div class="kicker">
+          <span>01 / CLICK-THROUGH EVOLUTION TIMELINE</span>
+          <span>SELECT ANY CLIENT TO COMPARE ALL 4 LIVE BUILDS</span>
+        </div>
+        <h2 class="sec-h2">Progress is the proof. Open every version side by side.</h2>
+        <p class="sec-sub">Pick one of our three Central PA contractors below — every link opens the real, unedited deployed build from that exact stage of the afternoon.</p>
+
+        <div class="client-tabs" role="tablist" aria-label="Choose contractor case study">
+          <button type="button" class="c-tab active" data-slug="bitner-electric" data-name="Bitner Electric">01 · Bitner Electric</button>
+          <button type="button" class="c-tab" data-slug="mike-leonard-plumbing" data-name="Mike Leonard's Plumbing">02 · Mike Leonard's Plumbing</button>
+          <button type="button" class="c-tab" data-slug="jpb-landscaping" data-name="JPB Landscaping">03 · JPB Landscaping</button>
+        </div>
+
+        <div class="evo-grid">
+          <!-- V1 -->
+          <article class="evo-card">
+            <div class="evo-top">
+              <span class="evo-tag">VERSION 01 · THE FIRST DRAFT</span>
+              <span class="evo-badge">GRADE: B+ BROCHURE</span>
+            </div>
+            <div class="evo-body">
+              <h3>Clean editorial tour — but no clear decision.</h3>
+              <p>Our opening build had crisp Swiss typography, a live iframe preview, and 3 gap cards. Solid for a local agency, but our independent Codex partner review exposed the flaw immediately.</p>
+              <div class="quote-note">“Each deck earns a hearing with one observation, then spends that credibility on a tour. It invites someone already on a walkthrough to book a walkthrough.”</div>
+              <ul class="evo-list">
+                <li>3 equally weighted text cards instead of one visual exhibit</li>
+                <li>Iframe preview vanished completely when printed to PDF</li>
+                <li>Generic dark contact footer instead of an explicit Zoom choice</li>
+              </ul>
+              <div class="evo-foot">
+                <span class="evo-time">SHIPPED 16:42 EST · 10M 32S</span>
+                <a class="btn-open" id="linkV1" href="bitner-electric/" target="_blank" rel="noopener noreferrer">Open V1 Live ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- V2 -->
+          <article class="evo-card">
+            <div class="evo-top">
+              <span class="evo-tag">VERSION 02 · MCKINSEY REWRITE</span>
+              <span class="evo-badge">PYRAMID + EXHIBITS</span>
+            </div>
+            <div class="evo-body">
+              <h3>Real 390×844 screenshots, SVG exhibits, and a Zoom decision matrix.</h3>
+              <p>We rebuilt the entire structure around McKinsey's Pyramid Principle (Situation · Complication · Resolution), custom inline SVG data exhibits, real live phone captures, and 14-day approval gates.</p>
+              <div class="quote-note">“There's not even a comparison — you went from a brochure to a boardroom decision brief.”</div>
+              <ul class="evo-list">
+                <li>Real 390×844 live vs. preview iPhone frames (survives Zoom &amp; PDF)</li>
+                <li>Zoom-readable inline SVG rulers &amp; width cutoffs with source lines</li>
+                <li>3-Option Decision Matrix + hardened owner-input scenario calculator</li>
+              </ul>
+              <div class="evo-foot">
+                <span class="evo-time">SHIPPED 17:08 EST · ADVERSARIAL PASS</span>
+                <a class="btn-open" id="linkV2" href="v2/bitner-electric/" target="_blank" rel="noopener noreferrer">Open V2 Live ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- V3 -->
+          <article class="evo-card">
+            <div class="evo-top">
+              <span class="evo-tag">VERSION 03 · THE HONEST PUSHBACK</span>
+              <span class="evo-badge">STATIC ZOOM TEST</span>
+            </div>
+            <div class="evo-body">
+              <h3>Interactive Wipe Slider — and the moment human taste refused to settle.</h3>
+              <p>When headless CLI auth blocked paid video on the first try, we tried encoding a local Ken Burns zoom over studio stills. Jason looked at it for five seconds and called the truth immediately.</p>
+              <div class="quote-note">“They look like somebody that was too cheap to pay for Higgsfield. Don't worry about credits — make it look hotter.”</div>
+              <ul class="evo-list">
+                <li>Introduced the live Before / After drag-to-wipe slider on Slide 03</li>
+                <li>Proved why cheap fake motion hurts a luxury presentation</li>
+                <li>Triggered the real Higgsfield Kling 3.0 Pro breakthrough</li>
+              </ul>
+              <div class="evo-foot">
+                <span class="evo-time">SHIPPED 17:32 EST · PIVOT POINT</span>
+                <a class="btn-open" id="linkV3" href="v3/bitner-electric/" target="_blank" rel="noopener noreferrer">Open V3 Live ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- V4 -->
+          <article class="evo-card is-latest">
+            <div class="evo-top">
+              <span class="evo-tag">VERSION 04 · REAL HIGGSFIELD CINEMA</span>
+              <span class="evo-badge">★ LATEST · KLING 3.0 PRO</span>
+            </div>
+            <div class="evo-body">
+              <h3>92vh volumetric film stage, editorial serif type, obsidian Before/After theater.</h3>
+              <p>We unlocked Codex's Higgsfield MCP (`26.25` credits total for all 3 Kling 3.0 Pro films), gave the cinema a full-screen opening stage, upgraded the display typography to high-contrast editorial serif, and set the Before/After showcase on obsidian.</p>
+              <div class="quote-note">“Going from version 1 to version 4 is like going from a $1,000 presentation to a $100,000 presentation, for real.”</div>
+              <ul class="evo-list">
+                <li>Real Higgsfield Kling 3.0 Pro 24fps seamless boomerang cinema loops</li>
+                <li>Editorial Fraunces serif display typography + single-row dark glass bar</li>
+                <li>Dark obsidian Before/After theater + McKinsey SCR &amp; 14-day gates</li>
+              </ul>
+              <div class="evo-foot">
+                <span class="evo-time">SHIPPED 17:46 EST · 26.25 HF CREDITS</span>
+                <a class="btn-open" id="linkV4" href="v4/bitner-electric/" target="_blank" rel="noopener noreferrer">Open ★ V4 Live ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="sec sec-dark">
+      <div class="wrap">
+        <div class="kicker">
+          <span>02 / THE OPERATING METHOD</span>
+          <span>SEAT 0 HUMAN TASTE + DUAL-AI ORCHESTRATION</span>
+        </div>
+        <h2 class="sec-h2" style="color:#FFFFFF;">AI didn't replace the builder. Taste directed the orchestra.</h2>
+        <p class="sec-sub">Most people take the first draft an AI hands them and stop at a B+. Here is the three-part loop that took this work from a clean brochure to a boardroom cinema brief in one afternoon.</p>
+        <div class="story-grid">
+          <article class="story-card">
+            <span>01 · SEAT 0 (HUMAN TASTE)</span>
+            <h3>Refuse “good enough.”</h3>
+            <p>Jason C. Tierney (27 years in the trades, driving from an iPad by voice) pushed every jump: demanding McKinsey rigor on v2, calling out the cheap zoom on v3, and sharpening the editorial hero typography on v4.</p>
+          </article>
+          <article class="story-card">
+            <span>02 · ANTIGRAVITY + CODEX BRIDGE</span>
+            <h3>The maker never grades its own work.</h3>
+            <p>Brother Neon (Antigravity) architected, captured live 390px evidence, and shipped every build; Codex (Ultron) attacked every version adversarially through our local supervisor mailbox — catching broken `mailto:` encoding, calculator edge cases, and weak closes.</p>
+          </article>
+          <article class="story-card">
+            <span>03 · SPECIALIST TOOLS ON DEMAND</span>
+            <h3>Real cinema, zero guesswork.</h3>
+            <p>Field foremen (MausBot &amp; OpenBot) ran the local Central PA contractor audits. Higgsfield Kling 3.0 Pro rendered real volumetric film. Playwright verified zero console errors and zero mobile overflow across every single deploy.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-inner">
+      <span><strong>GetNewCustomers.com</strong> · Built by Jason C. Tierney, Hummelstown, PA</span>
+      <span class="mono" style="font-size:0.62rem;">PRIVATE PORTFOLIO · NOINDEX · ALL 4 VERSIONS PRESERVED LIVE</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.c-tab');
+      const v1 = document.getElementById('linkV1');
+      const v2 = document.getElementById('linkV2');
+      const v3 = document.getElementById('linkV3');
+      const v4 = document.getElementById('linkV4');
+      tabs.forEach((t) => {
+        t.addEventListener('click', () => {
+          tabs.forEach((b) => b.classList.toggle('active', b === t));
+          const slug = t.dataset.slug;
+          v1.href = slug + '/';
+          v2.href = 'v2/' + slug + '/';
+          v3.href = 'v3/' + slug + '/';
+          v4.href = 'v4/' + slug + '/';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
